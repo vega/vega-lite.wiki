@@ -10,17 +10,16 @@
 - [ ] Map, Tables
 
 
-- [ ] Missing helpful transforms (filter, sort)
+- [ ] Missing helpful transforms
   - ?? sort — apply sort transform first (and then use “index” to sort axis)
   - ?? Missing automatic sort to ensure correct line/area point sequence
+  - filter
+  - Date Transforms (Year, Month, Day — discrete and continuous)
 
 - [ ] Missing support for layers of marks (should be easy to add!)
 - [ ] Interactions
   - Labels (when hovering)
 
 - [ ] Lots of config options (default sizing, alpha, etc) missing from UI
-
-- [ ] Transform for Date (Year, Month, Day — discrete and continuous)
-
 - [ ] More type inference (right now only distinguish Q/O, no D, G)
 - [ ] Dynamicly assign default property based on width/height
