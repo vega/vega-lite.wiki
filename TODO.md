@@ -16,5 +16,5 @@
 - [ ] Map, Tables, Geo Data
 - [ ] Transform for Date (Year, Month, Day — discrete and continuous)
 
--[ ] more type inference (right now only distinguish Q/O  (no D, G)
--[ ] dynamicly assign default property based on width/height
+- [ ] more type inference (right now only distinguish Q/O  (no D, G)
+- [ ] dynamicly assign default property based on width/height
