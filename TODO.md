@@ -1,4 +1,4 @@
-- Missing support for faceting / small multiples
+- [ ] Missing support for faceting / small multiples
      - concat  –– x and y should be array
      - X,Y constant should be parameterized
      - cross/nest
