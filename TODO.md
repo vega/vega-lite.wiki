@@ -1,9 +1,9 @@
 - [ ] Missing support for faceting / small multiples
-- concat  –– x and y should be array
-- X,Y constant should be parameterized
-- cross/nest
-  - how to differentiate
-  - put them on row/col
+  - concat  –– x and y should be array
+  - X,Y constant should be parameterized
+  - cross/nest
+    - how to differentiate
+    - put them on row/col
 
 - [ ] Missing support for stacked graphs
 
