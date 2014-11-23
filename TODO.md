@@ -1,12 +1,3 @@
-Welcome to the vegalite wiki!
-
-
-
-# Known Limitations
-
-
-- UI for Count (Number of Records)
-
 - Missing support for faceting / small multiples
      - concat  –– x and y should be array
      - X,Y constant should be parameterized
@@ -16,15 +7,12 @@ Welcome to the vegalite wiki!
 
 - Missing support for stacked graphs
 - Missing helpful transforms (filter, sort)
-     - sort — apply sort transform first (and then use “index” to sort axis)
-- Missing automatic sort to ensure correct line/area point sequence
+     - ?? sort — apply sort transform first (and then use “index” to sort axis)
+     - ?? Missing automatic sort to ensure correct line/area point sequence
 - Missing support for layers of marks (should be easy to add!)
 - Lots of config options (default sizing, alpha, etc) missing from UI
-     [ ]default sizing
+- Map, Tables, Geo Data
+- Transform for Date (Year, Month, Day — discrete and continuous)
 
-Future
-- overflow mode when the cardinality is too high
-- type inference or not?
-- conversion type <—> bit (O=1, Q=2, T=4)
+- more type inference (right now only distinguish Q/O  (no D, G)
 - dynamicly assign default property based on width/height
-
