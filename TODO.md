@@ -18,7 +18,8 @@
 
 - [ ] Missing support for layers of marks (should be easy to add!)
 - [ ] Interactions
-  - Labels (when hovering)
+  - Labels 
+  - Tooltips (when hovering)
 
 - [ ] Lots of config options (default sizing, alpha, etc) missing from UI
 - [ ] More type inference (right now only distinguish Q/O, no D, G)
