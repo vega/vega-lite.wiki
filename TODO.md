@@ -6,6 +6,7 @@
           - put them on row/col
 
 -[ ] Missing support for stacked graphs
+
 -[ ] Missing helpful transforms (filter, sort)
      - ?? sort — apply sort transform first (and then use “index” to sort axis)
      - ?? Missing automatic sort to ensure correct line/area point sequence
