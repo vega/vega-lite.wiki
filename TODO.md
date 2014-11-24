@@ -14,7 +14,7 @@
   - ?? sort — apply sort transform first (and then use “index” to sort axis)
   - ?? Missing automatic sort to ensure correct line/area point sequence
   - filter
-  - Date Transforms (Year, Month, Day — discrete and continuous)
+  - Date Transforms — getYear/Month/Day/Hour/Minute/Second(), binByMonth/Day/DayOfWeek/Hour/Minute()
 
 - [ ] Missing support for layers of marks (should be easy to add!)
 - [ ] Interactions
