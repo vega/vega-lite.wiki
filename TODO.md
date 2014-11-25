@@ -6,7 +6,7 @@
     - put them on row/col
 
 
-- [ ] Missing support for stacked graphs
+- [x] Missing support for stacked graphs
 - [ ] Map, Tables
 
 
