@@ -1,3 +1,6 @@
+
+# Single 
+
 ## mark:point
 
 ### aggregate
@@ -19,3 +22,8 @@
 
 
 ## map
+
+
+
+# Small Multiples
+
