@@ -6,15 +6,21 @@ TODO
 
 ## Single 
 
-### mark:point
+### mark:point (Plots)
 
-#### aggregate
+#### aggregated scatter plots
 
 
-#### raw 
+#### raw data scatter plots
 
-- [x] QxQ -`population/point__x-age-Q__y-people-Q.json`
+- [x] QxQ `population/point__x-age-Q__y-people-Q.json`
 - [ ] QxO
+
+- [ ] QxQxO (on shape)
+- [ ] QxQxO (on color)
+- [ ] QxQxOxO (on color & shape)
+
+#### bubble plots
 
 ### mark:bar
 
