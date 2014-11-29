@@ -1,6 +1,5 @@
 - [ ] Missing support for faceting / small multiples
   - concat  –– x and y should be array
-  - X,Y constant should be parameterized
   - cross/nest
     - how to differentiate
     - put them on row/col
@@ -21,6 +20,6 @@
   - Labels 
   - Tooltips (when hovering)
 
-- [ ] Lots of config options (default sizing, alpha, etc) missing from UI
-- [ ] More type inference (right now only distinguish Q/O, no D, G)
+- UI Improvement see #7
+
 - [ ] Dynamicly assign default property based on width/height
