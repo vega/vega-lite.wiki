@@ -9,7 +9,7 @@ TODO
 ### mark:point (Plots)
 
 #### aggregated scatter plots
-
+- [ ] QxQxO (on Color/Shape)
 
 #### raw data scatter plots
 
@@ -44,10 +44,10 @@ TODO: + shape + color
 - [ ] QxTxO 
 
 ### mark:text
+- [ ] OxOxQ
 
-
-### map
-
+### symbol map
+- [ ] GxQ
 
 
 ## Small Multiples
