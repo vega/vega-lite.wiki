@@ -4,7 +4,7 @@ TODO
 
 # Specs
 
-## Single 
+## Test Various Types of Single Plots 
 
 ### mark:point (Plots)
 
@@ -21,17 +21,27 @@ TODO
 - [ ] QxQxOxO (on color & shape)
 
 #### bubble plots
+- [ ] QxQxQ  
+
+TODO: + shape + color
 
 ### mark:bar
+- [ ] QxO
 
 #### Stacked Bar
+- [ ] QxOxO
 
 ### mark:line
+- [ ] QxT
 
 #### Colored Line
+- [ ] QxTxO 
 
 ### mark:area
+- [ ] QxT
 
+#### Stack Area
+- [ ] QxTxO 
 
 ### mark:text
 
