@@ -4,10 +4,7 @@
     - how to differentiate
     - put them on row/col
 
-
-- [x] Missing support for stacked graphs
 - [ ] Map, Tables
-
 
 - [ ] Missing helpful transforms
   - ?? sort — apply sort transform first (and then use “index” to sort axis)
