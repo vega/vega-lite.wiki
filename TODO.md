@@ -1,9 +1,3 @@
-- [ ] Missing support for faceting / small multiples [#4](https://github.com/uwdata/vegalite/issues/4)
-  - concat  –– x and y should be array
-  - cross/nest
-    - how to differentiate
-    - put them on row/col
-
 - [ ] Map, Tables
 
 - [ ] Missing helpful transforms
