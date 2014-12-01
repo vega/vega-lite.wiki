@@ -20,6 +20,6 @@
   - Labels 
   - Tooltips (when hovering)
 
-- UI Improvement see #7
+- [ ] UI Improvement see [#7](https://github.com/uwdata/vegalite/issues/7)
 
 - [ ] Dynamicly assign default property based on width/height
