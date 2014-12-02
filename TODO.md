@@ -4,5 +4,4 @@ These should be moved to issues!
 - [ ] Missing helpful transforms
   - ?? sort — apply sort transform first (and then use “index” to sort axis)
 
-- [ ] Interactions
-  - Labels 
+- [ ] Dynamicly assign default property based on width/height
