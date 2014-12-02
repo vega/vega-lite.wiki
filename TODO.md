@@ -4,7 +4,6 @@ These should be moved to issues!
 
 - [ ] Missing helpful transforms
   - ?? sort — apply sort transform first (and then use “index” to sort axis)
-  - filter
   - Date Transforms — `getYear/Month/Day/Hour/Minute/Second()`, `binByMonth/Day/DayOfWeek/Hour/Minute()`
 
 - [ ] Missing support for layers of marks (should be easy to add!)
