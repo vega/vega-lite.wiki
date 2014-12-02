@@ -6,6 +6,3 @@ These should be moved to issues!
 
 - [ ] Interactions
   - Labels 
-  - Tooltips (when hovering)
-
-- [ ] Dynamicly assign default property based on width/height
