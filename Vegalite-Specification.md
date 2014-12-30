@@ -14,6 +14,8 @@ Vegalite Encoding is a JSON file with the following format.
 
 **encType** = Visual Variable = `x`, `y`, `row`, `col`, `color`, `alpha`
 
+## Field Definition (FieldDef)
+
 **fieldDef** is a JSON with the following format
 
 ```
