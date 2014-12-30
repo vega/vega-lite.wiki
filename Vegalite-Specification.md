@@ -40,3 +40,9 @@ Vegalite Encoding is a JSON file with the following format.
 * **type** log, linear, ... -- see  [Vega Scale](https://github.com/trifacta/vega/wiki/Scales)
 
 //TODO
+
+## Visualization Configs
+
+- **weight**
+- **font**
+
