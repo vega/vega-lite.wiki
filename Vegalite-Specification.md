@@ -18,7 +18,7 @@ Vegalite Encoding is a JSON file with the following format.
 
 **fieldDef** is a JSON with the following format
 
-```json
+```js
 {
   name: __fieldName__,
   type: __O/Q/T/G__,
