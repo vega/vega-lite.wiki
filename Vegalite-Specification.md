@@ -1,5 +1,5 @@
 Vegalite Encoding is a JSON file with the following format.
-```
+```json
 {
    marktype: __marktype__,
    enc: { 
@@ -18,7 +18,7 @@ Vegalite Encoding is a JSON file with the following format.
 
 **fieldDef** is a JSON with the following format
 
-```
+```json
 {
   name: __fieldName__,
   type: __O/Q/T/G__,
@@ -36,5 +36,4 @@ Vegalite Encoding is a JSON file with the following format.
 ## Scale Properties
 
 * **type** log, linear, ... -- see  [Vega Scale](https://github.com/trifacta/vega/wiki/Scales)
-
 
