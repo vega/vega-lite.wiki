@@ -6,7 +6,7 @@ Vegalite Encoding is a JSON file with the following format.
      __encType__: __fieldDef__, // future: support [fieldDef, …] for x,y, row, col
      ...
    },
-   cfg: __config__
+   cfg: __config__ // should this be splitted into marks (for marks properties and cfg)?
 }
 ```
 
@@ -53,11 +53,39 @@ enc:{
 
 ## Scale Properties
 
-* **type** log, linear, ... -- see  [Vega Scale](https://github.com/trifacta/vega/wiki/Scales)
+Supporting the following properties from [Vega Scale](https://github.com/trifacta/vega/wiki/Scales):
+
+**type**, **reverse**, **zero**
+
+//TO DISCUSS: domain, domainMin/Max, range, Ordinal Scale Properties ..?
+
+* **includeZero**
 
 //TODO
 
 ## Visualization Configs
+
+### Config Specific for Bar Marks
+
+- **barSize**
+- **bandSize**
+
+### Config Specific for Point / Square / Circle Marks
+
+- **pointSize**
+- **pointShape**
+- **strokeWidth**
+
+### Config Specific for Text Marks
+
+- **textColor**
+- **textAlign**
+- **textBaseline**
+- **textMargin**
+- **font**
+- **fontSize**
+- **fontWeight**
+- **fontStyle**
 
 - **weight**
 - **font**
