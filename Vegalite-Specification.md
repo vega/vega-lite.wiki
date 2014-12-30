@@ -1,5 +1,5 @@
 Vegalite Encoding is a JSON file with the following format.
-```json
+```js
 {
    marktype: __marktype__,
    enc: { 
