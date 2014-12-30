@@ -39,15 +39,12 @@ If you want constant color, you do not have to specify name and type
 
 ```js
 enc:{
-  color: {}
+  color: {color: …},
   … 
 }
 ```
 
 * **type** (of [level of measurement](https://en.wikipedia.org/wiki/Level_of_measurement)) ordinal, quantitative, time
-* 
-
-
 
 
 ## Axis Properties
