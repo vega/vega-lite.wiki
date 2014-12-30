@@ -25,11 +25,30 @@ Vegalite Encoding is a JSON file with the following format.
   bin: __true__ // should become __bin_props__,
   aggr: __aggrType:sum/min/max/avg/…__,
   axis: __axis_props__,
-  scale: __scale_props__
+  scale: __scale_props__,
+  __special_props__
+}
+```
+Common Field Properties
+
+* **name** field name of the column (can be null for constant field)
+
+Example:
+
+If you want constant color, you do not have to specify name and type
+
+```js
+enc:{
+  color: {}
+  … 
 }
 ```
 
 * **type** (of [level of measurement](https://en.wikipedia.org/wiki/Level_of_measurement)) ordinal, quantitative, time
+* 
+
+
+
 
 ## Axis Properties
 
@@ -45,4 +64,3 @@ Vegalite Encoding is a JSON file with the following format.
 
 - **weight**
 - **font**
-
