@@ -33,7 +33,10 @@ Vegalite Encoding is a JSON file with the following format.
 
 ## Axis Properties
 
+//TODO
+
 ## Scale Properties
 
 * **type** log, linear, ... -- see  [Vega Scale](https://github.com/trifacta/vega/wiki/Scales)
 
+//TODO
