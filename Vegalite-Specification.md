@@ -6,13 +6,14 @@ Vegalite Encoding is a JSON file with the following format.
      __encType__: __fieldDef__, // future: support [fieldDef, …] for x,y, row, col
      ...
    },
+   filter: [__filter__, ...]
    cfg: __config__ // should this be splitted into marks (for marks properties and cfg)?
 }
 ```
 
 **marktype** = line, bar, …
 
-**encType** = Visual Variable = `x`, `y`, `row`, `col`, `color`, `alpha`
+**encType** = Visual Variable = `x`, `y`, `row`, `col`, `color`, `alpha`, `shape`, `detail`
 
 ## Field Definition (FieldDef)
 
