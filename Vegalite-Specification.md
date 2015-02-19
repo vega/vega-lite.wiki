@@ -1,4 +1,4 @@
-Vegalite Encoding is a javascript object with the following format.
+Vegalite Specification is a javascript object with the following format.
 ```js
 {
    marktype: __marktype__,
