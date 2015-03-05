@@ -4,4 +4,6 @@
 
 - Implementing Polar Coordinate in Vegalite (and Visrec)
 
-- Implementing Filter UI for Vegalite UI
+- Vegalite-UI
+  - Implementing Filter UI
+  - Implementing ShowMe, Utilizing Visrec
