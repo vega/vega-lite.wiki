@@ -1,0 +1,73 @@
+### Contribute
+
+**Help us develop Vegalite and its applications!**
+
+Interested in helping to improve Vegalite? 
+Here are some ways to contribute. 
+
+- Find a bug? Report it, or better yet, fix it and send a pull request! Bug reports should be submitted as issues on GitHub. Please include sufficient details that others can reproduce the bug.
+
+- Develop new examples. Build out a corpus of stand-alone examples.
+
+- Fix [bugs](https://github.com/uwdata/vegalite/labels/bugs) and add new features to vegalite.  We list a number of example project ideas below.  In addition, you can also search for [help-wanted issues](https://github.com/uwdata/vegalite/issues?q=is%3Aopen+label%3A%22help+wanted%22) in the issues tracker too. - 
+
+#### Geographic Data and Map
+
+One possible project is to extend vegalite to support geographic data. First, extend Vegalite to support geographic coordinate (latitude and longitude) and geographic projection and support TopoJSON and GeoJSON for rendering map geometry (See #74).
+Adding Zooming and Panning Interaction using vega2 could be very helpful. 
+
+Other useful features include: 
+
+- Automatically determining area to show. 
+- Extend DataLib for convert commonly used geographic information (such as Address, State, Country)
+- Add helper for using color palette from ColorBrewer. 
+
+#### More Complex Graphics
+- Implementing Polar Coordinate (#408)
+- Implementing complex marks such as Box Plots (#220), Violin Plots.
+
+
+#### Optimizing Layout and Aesthetics
+
+In Vegalite, we current have simple layout algorithm for visualizations.  There are a number of possible extensions.  
+
+- **Chart Nesting** -- currently row/column faceting generate children cells using cross operator.  Implementing nesting operator would produce more efficient layout.  (See [Tableau’s VizQL](http://www.tableausoftware.com/products/technology) and 
+[Wilkinson’s Grammar of Graphics](http://books.google.com/books/about/The_Grammar_of_Graphics.html?id=_kRX4LoFfGQC)
+, #33.)
+
+- Implementing wrapped layout for small multiples (#393)
+
+
+- Implementing Dynamic Opacity Optimization (e.g. [for Scatter Plots](www.autodeskresearch.com/publications/overplotting
+))
+
+- Implementing [Arc-length based aspect ratio optimization](www.justintalbot.com/2011/08/arc-length-based-aspect-ratio-selection/
+)
+
+- Optimizing number of ticks on the axes.
+
+- Augment Vegalite with constraint-based layout for building dashboard
+
+#### Interactions
+- leverage vega2’s interaction to include basic interactions including selecting data point legends (and highlights), brushing area (for points), brushing axis. (for bar?). 
+
+- Create data management toolkit for view coordination in vegalite-based applications such as 
+[PoleStar](https://github.com/uwdata/polestar) and 
+[Voyager](https://github.com/uwdata/voyager)
+
+#### Binning Techniques
+
+- Extend Vega and Vegalite with more binning techniques.
+
+#### Unit Testing
+
+- Unit Test for each combination of mark type, encoding channel, types of data fields.  
+
+
+#### Help Improve Vegalite Applications
+
+Vegalite grammar enables a number of applications including user interface tools ([PoleStar](https://github.com/uwdata/polestar) and [Voyager](https://github.com/uwdata/voyager)) and visualization recommender ([Compass](https://github.com/uwdata/compass)).  Look at their contribute pages if you are interested!
+
+- [PoleStar: Contribute](https://github.com/uwdata/polestar/wiki/Contribute)
+- [Voyager: Contribute](https://github.com/uwdata/voyager/wiki/Contribute)
+- [Compass: Contribute](https://github.com/uwdata/compass/wiki/Contribute)
