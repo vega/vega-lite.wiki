@@ -9,7 +9,7 @@ Here are some ways to contribute.
 
 - Develop new examples. Build out a corpus of stand-alone examples.
 
-- Fix [bugs](https://github.com/uwdata/vegalite/labels/bugs) and add new features to vegalite.  We list a number of example project ideas below.  In addition, you can also search for [help-wanted issues](https://github.com/uwdata/vegalite/issues?q=is%3Aopen+label%3A%22help+wanted%22) in the issues tracker too. - 
+- Fix [bugs](https://github.com/uwdata/vegalite/labels/bugs) and add new features to vegalite.  We list a number of example project ideas below.  In addition, you can also search for [help-wanted issues](https://github.com/uwdata/vegalite/issues?q=is%3Aopen+label%3A%22help+wanted%22) in the issues tracker too.
 
 #### Geographic Data and Map
 
