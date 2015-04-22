@@ -13,7 +13,7 @@ Here are some ways to contribute.
 
 #### Geographic Data and Map
 
-One possible project is to extend vegalite to support geographic data. First, extend Vegalite to support geographic coordinate (latitude and longitude) and geographic projection and support TopoJSON and GeoJSON for rendering map geometry (See #74).
+One possible project is to extend vegalite to support geographic data. First, extend Vegalite to support geographic coordinate (latitude and longitude) and geographic projection and support TopoJSON and GeoJSON for rendering map geometry (See [#74](https://github.com/uwdata/vegalite/issues/74)).
 Adding Zooming and Panning Interaction using vega2 could be very helpful. 
 
 Other useful features include: 
@@ -23,8 +23,8 @@ Other useful features include:
 - Add helper for using color palette from ColorBrewer. 
 
 #### More Complex Graphics
-- Implementing Polar Coordinate (#408)
-- Implementing complex marks such as Box Plots (#220), Violin Plots.
+- Implementing Polar Coordinate ([#408](https://github.com/uwdata/vegalite/issues/408))
+- Implementing complex marks such as Box Plots ([#220](https://github.com/uwdata/vegalite/issues/220)), Violin Plots.
 
 
 #### Optimizing Layout and Aesthetics
@@ -33,9 +33,9 @@ In Vegalite, we current have simple layout algorithm for visualizations.  There 
 
 - **Chart Nesting** -- currently row/column faceting generate children cells using cross operator.  Implementing nesting operator would produce more efficient layout.  (See [Tableau’s VizQL](http://www.tableausoftware.com/products/technology) and 
 [Wilkinson’s Grammar of Graphics](http://books.google.com/books/about/The_Grammar_of_Graphics.html?id=_kRX4LoFfGQC)
-, #33.)
+, [#33](https://github.com/uwdata/vegalite/issues/33).)
 
-- Implementing wrapped layout for small multiples (#393)
+- Implementing wrapped layout for small multiples ([#393](https://github.com/uwdata/vegalite/issues/393))
 
 
 - Implementing Dynamic Opacity Optimization (e.g. [for Scatter Plots](www.autodeskresearch.com/publications/overplotting
