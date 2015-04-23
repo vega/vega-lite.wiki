@@ -1,5 +1,3 @@
-# Contribute
-
 **Help us develop Vegalite and its applications!**
 
 Interested in helping to improve Vegalite? 
