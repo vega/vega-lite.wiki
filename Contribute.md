@@ -37,7 +37,6 @@ Other useful features include:
 [Voyager](https://github.com/uwdata/voyager)
 
 
-
 ## More Complex Graphics
 - Implementing Polar Coordinate ([#408](https://github.com/uwdata/vegalite/issues/408))
 - Implementing complex marks such as Box Plots ([#220](https://github.com/uwdata/vegalite/issues/220)), Violin Plots.
