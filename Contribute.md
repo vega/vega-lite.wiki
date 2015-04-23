@@ -1,4 +1,4 @@
-### Contribute
+# Contribute
 
 **Help us develop Vegalite and its applications!**
 
@@ -17,7 +17,7 @@ When filing a a new issue, please include sufficient details that others can rep
 
 - If you have any questions, please feel free to post a question in our [discussion group](https://groups.google.com/forum/#!forum/vegalite).
 
-#### Geographic Data and Map
+## Geographic Data and Map
 
 One possible project is to extend vegalite to support geographic data. First, extend Vegalite to support geographic coordinate (latitude and longitude) and geographic projection and support TopoJSON and GeoJSON for rendering map geometry (See [#74](https://github.com/uwdata/vegalite/issues/74)).
 Adding Zooming and Panning Interaction using vega2 could be very helpful. 
@@ -29,7 +29,7 @@ Other useful features include:
 - Add helper for using color palette from ColorBrewer. 
 
 
-#### Interactions
+## Interactions
 - Leverage [vega2](https://github.com/uwdata/vega/tree/v2)’s interaction to include basic interactions including selecting data point legends (and highlights), brushing area (for points), brushing axis. (for bar?). 
 
 - Create data management toolkit for view coordination in vegalite-based applications such as 
@@ -38,12 +38,12 @@ Other useful features include:
 
 
 
-#### More Complex Graphics
+## More Complex Graphics
 - Implementing Polar Coordinate ([#408](https://github.com/uwdata/vegalite/issues/408))
 - Implementing complex marks such as Box Plots ([#220](https://github.com/uwdata/vegalite/issues/220)), Violin Plots.
 
 
-#### Optimizing Layout and Aesthetics
+## Optimizing Layout and Aesthetics
 
 In Vegalite, we current have simple layout algorithm for visualizations.  There are a number of possible extensions.  
 
@@ -64,16 +64,13 @@ In Vegalite, we current have simple layout algorithm for visualizations.  There 
 
 - Augment Vegalite with constraint-based layout for building dashboard
 
-#### Binning Techniques
+## Extend Vega
 
-- Extend Vega and Vegalite with more binning techniques.
+Some features will require you to implement new transformation in vega first. 
 
-#### Unit Testing
+- For example, add more binning techniques such as [hexagonal binning](http://bl.ocks.org/mbostock/4248145).
 
-- Unit Test for each combination of mark type, encoding channel, types of data fields.  
-
-
-#### Help Improve Vegalite Applications
+## Help Improve Vegalite Applications
 
 Vegalite grammar enables a number of applications including user interface tools ([PoleStar](https://github.com/uwdata/polestar) and [Voyager](https://github.com/uwdata/voyager)) and visualization recommender ([Compass](https://github.com/uwdata/compass)).  Look at their contribute pages if you are interested!
 
