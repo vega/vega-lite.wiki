@@ -26,6 +26,16 @@ Other useful features include:
 - Extend DataLib for convert commonly used geographic information (such as Address, State, Country)
 - Add helper for using color palette from ColorBrewer. 
 
+
+#### Interactions
+- Leverage vega2’s interaction to include basic interactions including selecting data point legends (and highlights), brushing area (for points), brushing axis. (for bar?). 
+
+- Create data management toolkit for view coordination in vegalite-based applications such as 
+[PoleStar](https://github.com/uwdata/polestar) and 
+[Voyager](https://github.com/uwdata/voyager)
+
+
+
 #### More Complex Graphics
 - Implementing Polar Coordinate ([#408](https://github.com/uwdata/vegalite/issues/408))
 - Implementing complex marks such as Box Plots ([#220](https://github.com/uwdata/vegalite/issues/220)), Violin Plots.
@@ -51,13 +61,6 @@ In Vegalite, we current have simple layout algorithm for visualizations.  There 
 - Optimize number of ticks on the axes.
 
 - Augment Vegalite with constraint-based layout for building dashboard
-
-#### Interactions
-- *** Leverage vega2’s interaction to include basic interactions including selecting data point legends (and highlights), brushing area (for points), brushing axis. (for bar?). 
-
-- *** Create data management toolkit for view coordination in vegalite-based applications such as 
-[PoleStar](https://github.com/uwdata/polestar) and 
-[Voyager](https://github.com/uwdata/voyager)
 
 #### Binning Techniques
 
