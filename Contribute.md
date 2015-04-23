@@ -45,9 +45,8 @@ Other useful features include:
 
 In Vegalite, we current have simple layout algorithm for visualizations.  There are a number of possible extensions.  
 
-- **Chart Nesting** -- currently row/column faceting generate children cells using cross operator.  Implementing nesting operator would produce more efficient layout.  (See [Tableau’s VizQL](http://www.tableausoftware.com/products/technology) and 
-[Wilkinson’s Grammar of Graphics](http://books.google.com/books/about/The_Grammar_of_Graphics.html?id=_kRX4LoFfGQC)
-, [#33](https://github.com/uwdata/vegalite/issues/33).)
+- [#33](https://github.com/uwdata/vegalite/issues/33) — **Chart Nesting** -- currently row/column faceting generate children cells using cross operator.  Implementing nesting operator would produce more efficient layout.  (See [Tableau’s VizQL](http://www.tableausoftware.com/products/technology) and 
+[Wilkinson’s Grammar of Graphics](http://books.google.com/books/about/The_Grammar_of_Graphics.html?id=_kRX4LoFfGQC))
 
 - Implement wrapped/table layout for small multiples ([#393](https://github.com/uwdata/vegalite/issues/393))
 
