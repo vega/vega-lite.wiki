@@ -5,11 +5,15 @@
 Interested in helping to improve Vegalite? 
 Here are some ways to contribute. 
 
-- Find a bug? Report it, or better yet, fix it and send a pull request! Bug reports should be submitted as issues on GitHub. Please include sufficient details that others can reproduce the bug.
+- Find a bug? Report it as [an issue](https://github.com/uwdata/vegalite/issues). 
+Before submitting a bug report or feature request, check to make sure it hasn't already been submitted.
+When filing a a new issue, please include sufficient details that others can reproduce the bug.
 
 - Develop new examples. Build out a corpus of stand-alone examples.
 
-- Fix [bugs](https://github.com/uwdata/vegalite/labels/bugs) and add new features to vegalite.  We list a number of example project ideas below.  In addition, you can also search for [help-wanted issues](https://github.com/uwdata/vegalite/issues?q=is%3Aopen+label%3A%22help+wanted%22) in the issues tracker too.
+- Fix [bugs](https://github.com/uwdata/vegalite/labels/bugs) and send a pull request!
+
+- Help us extend Vegalite. There are a number of issues that we have labeled as [help-wanted issues](https://github.com/uwdata/polestar/issues?q=is%3Aopen+label%3A%22help+wanted%22) that could benefit from your help! If you have time for a small project or need an idea for a class project at school, we also list a number of self-contained project ideas below.  
 
 #### Geographic Data and Map
 
