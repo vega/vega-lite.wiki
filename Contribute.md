@@ -15,6 +15,8 @@ When filing a a new issue, please include sufficient details that others can rep
 
 - Help us extend Vegalite. There are a number of issues that we have labeled as [help-wanted issues](https://github.com/uwdata/polestar/issues?q=is%3Aopen+label%3A%22help+wanted%22) that could benefit from your help! If you have time for a small project or need an idea for a class project at school, we also list a number of self-contained project ideas below.  
 
+- If you have any questions, please feel free to post a question in our [discussion group](https://groups.google.com/forum/#!forum/vegalite).
+
 #### Geographic Data and Map
 
 One possible project is to extend vegalite to support geographic data. First, extend Vegalite to support geographic coordinate (latitude and longitude) and geographic projection and support TopoJSON and GeoJSON for rendering map geometry (See [#74](https://github.com/uwdata/vegalite/issues/74)).
