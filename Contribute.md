@@ -35,23 +35,23 @@ In Vegalite, we current have simple layout algorithm for visualizations.  There 
 [Wilkinson’s Grammar of Graphics](http://books.google.com/books/about/The_Grammar_of_Graphics.html?id=_kRX4LoFfGQC)
 , [#33](https://github.com/uwdata/vegalite/issues/33).)
 
-- Implementing wrapped layout for small multiples ([#393](https://github.com/uwdata/vegalite/issues/393))
+- Implement wrapped/table layout for small multiples ([#393](https://github.com/uwdata/vegalite/issues/393))
 
 
-- Implementing Dynamic Opacity Optimization (e.g. [for Scatter Plots](www.autodeskresearch.com/publications/overplotting
+- Implement Dynamic Opacity Optimization (e.g. [for Scatter Plots](www.autodeskresearch.com/publications/overplotting
 ))
 
-- Implementing [Arc-length based aspect ratio optimization](www.justintalbot.com/2011/08/arc-length-based-aspect-ratio-selection/
+- Implement [Arc-length based aspect ratio optimization](www.justintalbot.com/2011/08/arc-length-based-aspect-ratio-selection/
 )
 
-- Optimizing number of ticks on the axes.
+- Optimize number of ticks on the axes.
 
 - Augment Vegalite with constraint-based layout for building dashboard
 
 #### Interactions
-- leverage vega2’s interaction to include basic interactions including selecting data point legends (and highlights), brushing area (for points), brushing axis. (for bar?). 
+- *** Leverage vega2’s interaction to include basic interactions including selecting data point legends (and highlights), brushing area (for points), brushing axis. (for bar?). 
 
-- Create data management toolkit for view coordination in vegalite-based applications such as 
+- *** Create data management toolkit for view coordination in vegalite-based applications such as 
 [PoleStar](https://github.com/uwdata/polestar) and 
 [Voyager](https://github.com/uwdata/voyager)
 
