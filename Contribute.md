@@ -17,10 +17,9 @@ When filing a a new issue, please include sufficient details that others can rep
 
 - If you have any questions, please feel free to post a question in our [discussion group](https://groups.google.com/forum/#!forum/vegalite).
 
-## Geographic Data and Map
+## Geographic Data and Map - [#74](https://github.com/uwdata/vegalite/issues/74)
 
-One possible project is to extend vegalite to support geographic data. First, extend Vegalite to support geographic coordinate (latitude and longitude) and geographic projection and support TopoJSON and GeoJSON for rendering map geometry (See [#74](https://github.com/uwdata/vegalite/issues/74)).
-Adding Zooming and Panning Interaction using vega2 could be very helpful. 
+One possible project is to extend vegalite to support geographic data. First, extend Vegalite to support geographic coordinate (latitude and longitude) and geographic projection and support TopoJSON and GeoJSON for rendering map geometry.  Adding Zooming and Panning Interaction using vega2 could be very helpful. 
 
 Other useful features include: 
 
