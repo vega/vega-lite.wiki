@@ -69,7 +69,7 @@ Some features will require you to implement new transformation in vega first.
 
 ## Facilitate Vegalite sharing
 
-- develop equivalent of [bl.ocks.org](http://bl.ocks.org/) for vegalite. 
+- Develop a simple viewer for code examples shown on [Github Gist](http://gist.github.com) (equivalent of [bl.ocks.org](http://bl.ocks.org/)) for Vega and Vegalite. 
 
 ## Help Improve Vegalite Applications
 
