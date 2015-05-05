@@ -37,9 +37,9 @@ Other useful features include:
 
 
 ## More Complex Graphics
-- Implementing Polar Coordinate ([#408](https://github.com/uwdata/vegalite/issues/408))
-- Implementing complex marks such as Box Plots ([#220](https://github.com/uwdata/vegalite/issues/220)), Violin Plots.
-
+- Scatterplot Matrix 
+- Polar Coordinate ([#408](https://github.com/uwdata/vegalite/issues/408))
+- Statistical Graphics such as Box Plots ([#220](https://github.com/uwdata/vegalite/issues/220)), Violin Plots.
 
 ## Optimizing Layout and Aesthetics
 
