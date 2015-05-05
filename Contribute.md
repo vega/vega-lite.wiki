@@ -67,6 +67,10 @@ Some features will require you to implement new transformation in vega first.
 
 - For example, add more binning techniques such as [hexagonal binning](http://bl.ocks.org/mbostock/4248145).
 
+## Facilitate Vegalite sharing
+
+- develop equivalent of [bl.ocks.org](http://bl.ocks.org/) for vegalite. 
+
 ## Help Improve Vegalite Applications
 
 Vegalite grammar enables a number of applications including user interface tools ([PoleStar](https://github.com/uwdata/polestar) and [Voyager](https://github.com/uwdata/voyager)) and visualization recommender ([Compass](https://github.com/uwdata/compass)).  Look at their contribute pages if you are interested!
