@@ -67,7 +67,7 @@ Some features will require you to implement new transformation in vega first.
 
 - For example, add more binning techniques such as [hexagonal binning](http://bl.ocks.org/mbostock/4248145).
 
-## Facilitate Vegalite sharing
+## Facilitate Vegalite Sharing
 
 - Develop a simple viewer for code examples shown on [Github Gist](http://gist.github.com) (equivalent of [bl.ocks.org](http://bl.ocks.org/)) for Vega and Vegalite. 
 
