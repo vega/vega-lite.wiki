@@ -17,6 +17,13 @@ When filing a a new issue, please include sufficient details that others can rep
 
 - If you have any questions, please feel free to post a question in our [discussion group](https://groups.google.com/forum/#!forum/vegalite).
 
+
+## Facilitate Vegalite Sharing
+
+- Develop a simple viewer for code examples shown on [Github Gist](http://gist.github.com) (equivalent of [bl.ocks.org](http://bl.ocks.org/)) for Vega and Vegalite. 
+
+- Add command line utility.  Simply add a node script that compiles vegalite specs into vega specs and use vega’s command line to produce images. 
+
 ## Geographic Data and Map - [#74](https://github.com/uwdata/vegalite/issues/74)
 
 One possible project is to extend vegalite to support geographic data. First, extend Vegalite to support geographic coordinate (latitude and longitude) and geographic projection and support TopoJSON and GeoJSON for rendering map geometry.  Adding Zooming and Panning Interaction using vega2 could be very helpful. 
@@ -66,10 +73,6 @@ In Vegalite, we current have simple layout algorithm for visualizations.  There 
 Some features will require you to implement new transformation in vega first. 
 
 - For example, add more binning techniques such as [hexagonal binning](http://bl.ocks.org/mbostock/4248145).
-
-## Facilitate Vegalite Sharing
-
-- Develop a simple viewer for code examples shown on [Github Gist](http://gist.github.com) (equivalent of [bl.ocks.org](http://bl.ocks.org/)) for Vega and Vegalite. 
 
 ## Help Improve Vegalite Applications
 
