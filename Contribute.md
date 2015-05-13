@@ -1,61 +1,61 @@
-**Help us develop Vegalite and its applications!**
+**Help us develop Vega-lite and its applications!**
 
-Interested in helping to improve Vegalite? 
-Here are some ways to contribute. 
+Interested in helping to improve Vega-lite?
+Here are some ways to contribute.
 
-- Find a bug? Report it as [an issue](https://github.com/uwdata/vegalite/issues). 
+- Find a bug? Report it as [an issue](https://github.com/uwdata/vega-lite/issues).
 Before submitting a bug report or feature request, check to make sure it hasn't already been submitted.
 When filing a a new issue, please include sufficient details that others can reproduce the bug.
 
 - Develop new examples. Build out a corpus of stand-alone examples.
 
-- Fix [bugs](https://github.com/uwdata/vegalite/labels/bugs) and send a pull request!
+- Fix [bugs](https://github.com/uwdata/vega-lite/labels/bugs) and send a pull request!
 
-- Help us extend Vegalite. There are a number of issues that we have labeled as [help-wanted issues](https://github.com/uwdata/polestar/issues?q=is%3Aopen+label%3A%22help+wanted%22) that could benefit from your help! 
+- Help us extend Vega-lite. There are a number of issues that we have labeled as [help-wanted issues](https://github.com/uwdata/polestar/issues?q=is%3Aopen+label%3A%22help+wanted%22) that could benefit from your help!
 
-- If you have time for a small, self-contained project or need an idea for a class project at school, we also list a number of self-contained project ideas below.  
+- If you have time for a small, self-contained project or need an idea for a class project at school, we also list a number of self-contained project ideas below.
 
-- If you have any questions, please feel free to post a question in our [discussion group](https://groups.google.com/forum/#!forum/vegalite).
+- If you have any questions, please feel free to post a question in our [discussion group](https://groups.google.com/forum/#!forum/vega-lite).
 
 
-## Facilitate Vegalite Sharing
+## Facilitate Vega-lite Sharing
 
-- Develop a simple viewer for code examples shown on [Github Gist](http://gist.github.com) (equivalent of [bl.ocks.org](http://bl.ocks.org/)) for Vega and Vegalite. 
+- Develop a simple viewer for code examples shown on [Github Gist](http://gist.github.com) (equivalent of [bl.ocks.org](http://bl.ocks.org/)) for Vega and Vega-lite.
 
-- Add command line utility.  Simply add a node script that compiles vegalite specs into vega specs and use vega’s command line to produce images. [#34](https://github.com/uwdata/vegalite/issues/34)
+- Add command line utility.  Simply add a node script that compiles vega-lite specs into vega specs and use vega’s command line to produce images. [#34](https://github.com/uwdata/vega-lite/issues/34)
 
-## Geographic Data and Map - [#74](https://github.com/uwdata/vegalite/issues/74)
+## Geographic Data and Map - [#74](https://github.com/uwdata/vega-lite/issues/74)
 
-One possible project is to extend vegalite to support geographic data. First, extend Vegalite to support geographic coordinate (latitude and longitude) and geographic projection and support TopoJSON and GeoJSON for rendering map geometry.  Adding Zooming and Panning Interaction using vega2 could be very helpful. 
+One possible project is to extend vega-lite to support geographic data. First, extend Vega-lite to support geographic coordinate (latitude and longitude) and geographic projection and support TopoJSON and GeoJSON for rendering map geometry.  Adding Zooming and Panning Interaction using vega2 could be very helpful.
 
-Other useful features include: 
+Other useful features include:
 
-- Automatically determining area to show. 
+- Automatically determining area to show.
 - Extend DataLib for convert commonly used geographic information (such as Address, State, Country)
-- Add helper for using color palette from ColorBrewer. 
+- Add helper for using color palette from ColorBrewer.
 
 
 ## Interactions
-- Leverage [vega2](https://github.com/uwdata/vega/tree/v2)’s interaction to include basic interactions including selecting data point legends (and highlights), brushing area (for points), brushing axis. (for bar?). 
+- Leverage [vega2](https://github.com/uwdata/vega/tree/v2)’s interaction to include basic interactions including selecting data point legends (and highlights), brushing area (for points), brushing axis. (for bar?).
 
-- Create data management toolkit for view coordination in vegalite-based applications such as 
-[PoleStar](https://github.com/uwdata/polestar) and 
+- Create data management toolkit for view coordination in vega-lite-based applications such as
+[PoleStar](https://github.com/uwdata/polestar) and
 [Voyager](https://github.com/uwdata/voyager)
 
 
 ## More Complex Graphics
-- Scatterplot Matrix 
-- Polar Coordinate ([#408](https://github.com/uwdata/vegalite/issues/408))
-- Statistical Graphics such as Box Plots ([#220](https://github.com/uwdata/vegalite/issues/220)), Violin Plots.
+- Scatterplot Matrix
+- Polar Coordinate ([#408](https://github.com/uwdata/vega-lite/issues/408))
+- Statistical Graphics such as Box Plots ([#220](https://github.com/uwdata/vega-lite/issues/220)), Violin Plots.
 
 ## Optimizing Layout and Aesthetics
 
-In Vegalite, we current have simple layout algorithm for visualizations.  There are a number of possible extensions.  
+In Vega-lite, we current have simple layout algorithm for visualizations.  There are a number of possible extensions.
 
-- [#33](https://github.com/uwdata/vegalite/issues/33) — **Chart Nesting** -- currently row/column faceting generate children cells using cross operator.  Implementing nesting operator would produce more efficient layout.  (See [Tableau’s VizQL](http://www.tableausoftware.com/products/technology) and 
+- [#33](https://github.com/uwdata/vega-lite/issues/33) — **Chart Nesting** -- currently row/column faceting generate children cells using cross operator.  Implementing nesting operator would produce more efficient layout.  (See [Tableau’s VizQL](http://www.tableausoftware.com/products/technology) and
 [Wilkinson’s Grammar of Graphics](http://books.google.com/books/about/The_Grammar_of_Graphics.html?id=_kRX4LoFfGQC))
 
-- Implement wrapped/table layout for small multiples ([#393](https://github.com/uwdata/vegalite/issues/393))
+- Implement wrapped/table layout for small multiples ([#393](https://github.com/uwdata/vega-lite/issues/393))
 
 
 - Implement Dynamic Opacity Optimization (e.g. [for Scatter Plots](www.autodeskresearch.com/publications/overplotting
@@ -66,17 +66,17 @@ In Vegalite, we current have simple layout algorithm for visualizations.  There 
 
 - Optimize number of ticks on the axes.
 
-- Augment Vegalite with constraint-based layout for building dashboard
+- Augment Vega-lite with constraint-based layout for building dashboard
 
 ## Extend Vega
 
-Some features will require you to implement new transformation in vega first. 
+Some features will require you to implement new transformation in vega first.
 
 - For example, add more binning techniques such as [hexagonal binning](http://bl.ocks.org/mbostock/4248145).
 
-## Help Improve Vegalite Applications
+## Help Improve Vega-lite Applications
 
-Vegalite grammar enables a number of applications including user interface tools ([PoleStar](https://github.com/uwdata/polestar) and [Voyager](https://github.com/uwdata/voyager)) and visualization recommender ([Compass](https://github.com/uwdata/compass)).  Look at their contribute pages if you are interested!
+Vega-lite grammar enables a number of applications including user interface tools ([PoleStar](https://github.com/uwdata/polestar) and [Voyager](https://github.com/uwdata/voyager)) and visualization recommender ([Compass](https://github.com/uwdata/compass)).  Look at their contribute pages if you are interested!
 
 - [PoleStar: Contribute](https://github.com/uwdata/polestar/wiki/Contribute)
 - [Voyager: Contribute](https://github.com/uwdata/voyager/wiki/Contribute)
