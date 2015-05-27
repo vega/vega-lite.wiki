@@ -11,7 +11,7 @@ When filing a a new issue, please include sufficient details that others can rep
 
 - Fix [bugs](https://github.com/uwdata/vega-lite/labels/bugs) and send a pull request!
 
-- Help us extend Vega-lite. There are a number of issues that we have labeled as [help-wanted issues](https://github.com/uwdata/vega-lite/issues?q=is%3Aopen+label%3A%22help+wanted%22) that could benefit from your help!
+- Help us extend Vega-lite. There are a number of issues that we have labeled as [help-wanted issues](https://github.com/uwdata/vega-lite/issues?q=is%3Aopen+label%3A%22help-wanted%22) that could benefit from your help!
 A number of [issues with “easy” labels](https://github.com/uwdata/vega-lite/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Ahelp-wanted+label%3Aeasy) are probably simple to begin with. 
 
 - If you have time for a small, self-contained project or need an idea for a class project at school, we also list a number of self-contained project ideas below.
