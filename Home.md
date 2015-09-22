@@ -33,7 +33,7 @@ For example, a data table with two rows and two columns might look like this:
 
 ```js
 {
-  value: [{"x":0, "y":3}, {"x":1, "y":5}]]
+  values: [{"x":0, "y":3}, {"x":1, "y":5}]]
 }
 ```
 
