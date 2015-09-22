@@ -106,14 +106,21 @@ If none of the specified encoding channel contains aggregation, no additional da
 
 _(Coming Soon)_
 
+For now please see [scale json schema in schema.js](https://github.com/uwdata/vega-lite/blob/master/src/schema/schema.js#L91) 
+
 ### Axis
 
 _(Coming Soon)_
+
+For now please see [axis json schema in schema.js](https://github.com/uwdata/vega-lite/blob/master/src/schema/schema.js#L145) 
 
 ### Legends
 
 _(Coming Soon)_
 
+For now please see [legends json schema in schema.js](https://github.com/uwdata/vega-lite/blob/master/src/schema/schema.js#L265) 
+
 ## Config
 
-__Coming Soon!__ For now please see [config json schema in schema.js](https://github.com/uwdata/vega-lite/blob/master/src/schema/schema.js#L573) 
+_(Coming Soon)_ 
+For now please see [config json schema in schema.js](https://github.com/uwdata/vega-lite/blob/master/src/schema/schema.js#L573) 
