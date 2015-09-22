@@ -12,10 +12,10 @@ Vega-lite specification contains the following top-level properties.
 
 | Property      | Type          | Description    |
 | :------------ |:-------------:| :------------- |
-| [data](#Data) | Object        | An object describing data source |
+| [data](#data) | Object        | An object describing data source |
 | filter        | Array         | Array of predicates for filtering data.|
 | marktype      | String        | The mark type (`bar`, `line`, `area`, `point`, `text`) |
-| [encoding](#Encoding)      | Object        | key-value mapping between encoding channels and [data fields](#Field) |
+| [encoding](#encoding)| Object        | key-value mapping between encoding channels and encoding object |
 | config        | Object        | Configuration object.|
 
 
