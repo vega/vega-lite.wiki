@@ -31,7 +31,7 @@ Vega-lite currently supports single data source.  The data set can be specified 
 When specifying inline values, the data object contains only one "values" object, which is an array of javascript Object that maps variable names to their values.  
 For example, a data table with two rows and two columns might look like this:
 
-```json
+```js
 {
   value: [{"x":0, "y":3}, {"x":1, "y":5}]]
 }
