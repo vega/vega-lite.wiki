@@ -9,14 +9,13 @@ Vega-lite assumes a tabular data model: each data source is a set of records, wh
 
 Vega-lite specification contains the following top-level properties.  
 
-
-| Property      | Type          | Description    |
-| :------------ |:-------------:| :------------- |
-| [data](#data) | Object        | An object describing data source |
-| filter        | Array         | Array of predicates for filtering data.|
-| marktype      | String        | The mark type (`bar`, `line`, `area`, `point`, `text`) |
+| Property             | Type          | Description    |
+| :------------        |:-------------:| :------------- |
+| [data](#data)        | Object        | An object describing data source |
+| [filter](#filter)    | Array         | Array of predicates for filtering data.|
+| [marktype](#marktype)| String        | The mark type (`bar`, `line`, `area`, `point`, `text`) |
 | [encoding](#encoding)| Object        | key-value mapping between encoding channels and encoding object |
-| config        | Object        | Configuration object.|
+| [config](#config)    | Object        | Configuration object.|
 
 
 __Note:__ Vega-lite is currently an alpha software.  The specification syntax is subject to change and will become more stable once we reach 1.0.  See our development [[Roadmap]] here.
