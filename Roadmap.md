@@ -1,5 +1,17 @@
 # 0.8
 
 - Migrate to Vega 2
+- Revise syntax to be consistent with Vega and Datalib
 
-(more coming soon)
+# 1.0
+
+- Make Data Type Specification Optional [#512](/vega/vega-lite/issues/512) and Revise Data Type specification
+- Make Stats Optional Input for the compile function [#465](../../issues/465)
+- Layering [#585](../../issues/585)
+- Post-aggregation Filtering [#117](/vega/vega-lite/issues/117)
+- Formula Transform/Calculated Field [#37](../../issues/37)
+
+# 1.1 Composition
+- Nesting
+- Juxtaposing
+
