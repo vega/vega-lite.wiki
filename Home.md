@@ -7,7 +7,7 @@ single data source (`data`), a mark type (`marktype`), key-value
 visual encodings of data variables (`encoding`), and data transformations including filters (`filter`) and aggregate functions. 
 Vega-lite assumes a tabular data model: each data source is a set of records, where each record has values for the same set of variables.
 
-Vega-lite specification contains the following top-level properties.  
+Vega-lite specification contains the following top-level properties: 
 
 | Property             | Type          | Description    |
 | :------------        |:-------------:| :------------- |
