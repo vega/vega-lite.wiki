@@ -22,7 +22,7 @@ __Note:__ Vega-lite is currently an alpha software.  The specification syntax is
 
 ## Data
 
-Similar to Vega, the basic data model used by Vega is _tabular_ data, similar to a spreadsheet or database table. Individual data sets are assumed to contain a collection of records (or "rows"), which may contain any number of named data attributes (variables, or "columns").
+Similar to [Vega](/vega/vega), the basic data model used by Vega is _tabular_ data, similar to a spreadsheet or database table. Individual data sets are assumed to contain a collection of records (or "rows"), which may contain any number of named data attributes (variables, or "columns").
 
 Vega-lite currently supports single data source.  The data set can be specified either through including the data inline or providing a URL from which to load the data.
 
