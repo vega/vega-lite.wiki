@@ -11,8 +11,7 @@
 - Post-aggregation Filtering [#117](/vega/vega-lite/issues/117)
 - Formula Transform/Calculated Field [#37](../../issues/37)
 
-# 1.1
+# 1.1 Composition
 - Nesting
 - Juxtaposing
 
-(more coming soon)
