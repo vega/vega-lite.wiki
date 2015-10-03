@@ -4,7 +4,9 @@ Akin to [Vega](/vega/vega)'s [data model](vega/vega/wiki/Data), the basic data m
 
 Vega-lite currently supports single data source.  The data set can be specified either through including the data inline or providing a URL from which to load the data.
 
-## Inline Data
+## Data Source
+
+### Inline Data
 
 When specifying inline values, the data object contains only one "values" object, which is an array of javascript Object that maps variable names to their values.  
 For example, a data table with two rows and two columns (`a` and `b`) might look like this:
@@ -15,7 +17,7 @@ For example, a data table with two rows and two columns (`a` and `b`) might look
 }
 ```
 
-## Data from URL
+### Data from URL
 
 Alternatively, data can be specified from url using the following properties.  
 
@@ -26,3 +28,5 @@ Alternatively, data can be specified from url using the following properties.
 
 
 __Pending Revision__: We are considering to support a subset of Vega transformations – notably map-based transforms for new value derivation [#37](https://github.com/vega/issues/37). 
+
+## Data Transformation
