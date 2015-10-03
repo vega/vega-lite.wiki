@@ -10,7 +10,7 @@
 - Layering [#585](../../issues/585)
 - Post-aggregation Filtering [#117](/vega/vega-lite/issues/117)
 - Formula Transform/Calculated Field [#37](../../issues/37)
-- Support all applicable Vega scale, legend and axis properties [#181](../../issues/181)
+- Support all applicable Vega scale, legend, and axis properties [#181](../../issues/181)
 
 # 1.1 Composition
 - Nesting
