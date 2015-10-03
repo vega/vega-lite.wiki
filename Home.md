@@ -18,7 +18,7 @@ Vega-lite specification is a JSON object that contains the following top-level p
 | [config](#config)    | Object        | Configuration object.|
 
 
-__Note:__ Vega-lite is currently an alpha software.  The specification syntax is subject to change and will become more stable once we reach 1.0.  See our  [[Roadmap]] page for our development plan.  We have also added __"pending revision"__ note for sections that are likely to change.
+__Note:__ Vega-lite is currently an alpha software.  The specification syntax is subject to change and will become more stable once we reach 1.0.  See our  [[Roadmap]] page for our development plan.  Sections that are likely to change are annotated with  __"pending revision"__ notes.
 
 ## Data
 
