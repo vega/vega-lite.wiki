@@ -35,4 +35,17 @@ __Pending Revision__: We are considering to support a subset of Vega transformat
 
 ### Filter
 
+Vega-lite’s top-level<sup>1</sup> `filter` property is an array of predicate objects for filtering data.
+Each predicate object contains the following properties:
+
+| Property      | Type          | Description    |
+| :------------ |:-------------:| :------------- |
+| operator      | String        | Operator `>`, `>=`, `=`, `!=`, `<`, `<=`, `notNull` |
+| operands      | Array         | Array of operands for the operator (containing two operands for binary operator and one operand for unary operator). |
+
+
+<sup>1</sup> __Pending Revision__: 
+We might replace Vega-lite's predicate objects with vega expression.  
+
+
 ### Binning, Time Unit Conversion, Aggregation
