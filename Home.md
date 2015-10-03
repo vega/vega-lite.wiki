@@ -16,11 +16,13 @@ In the current version, Vega-lite specification<sup>1</sup> is a JSON object tha
 
 
 <sup>1</sup>
-Vega-lite is currently an alpha software.  The specification syntax is subject to change and will become more stable once we reach 1.0.  See our  [[Roadmap]] page for our development plan.  Sections that are likely to change are annotated with  __"pending revision"__ notes.
+Vega-lite is currently an alpha software.  The specification syntax is subject to change and will become more stable once we reach 1.0.  See our  [[Roadmap]] page for our development plan.  Sections that are likely to change are annotated with  __"Pending Revision"__ notes.
 
-<sup>2</sup> The `filter` property also might become a part of `data` property.  
+<sup>2</sup> __Pending Revision__:
+The `filter` property also might become a part of `data` property.  
 
-<sup>3</sup> The `marktype` property also might become a part of `encoding` property.  
+<sup>3</sup> __Pending Revision__:
+The `marktype` property also might become a part of `encoding` property.  
 
 
 ## Filter
