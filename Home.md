@@ -99,9 +99,17 @@ We are considering other properties of variables including specifying primitive 
 
 ### bin
 
-_(Coming Soon)_
+Each field can be binned by specifying a `bin` property object.  
+If `bin` is `undefined`, no binning is applied. 
 
-__Pending Revision__: We are revising how binning should be specified in Vega-lite and properties for binning.  
+A quantitative field's `bin` property object contains the following properties:
+
+| Property      | Type          | Description    |
+| :------------ |:-------------:| :------------- |
+| maxbins       | Integer       | The maximum number of allowable bins.  See [Datalib's binning documentation](https://github.com/vega/datalib/wiki/Statistics#dl_bins) for more information |
+
+
+__Pending Revision__: We are revising how binning should be specified in Vega-lite and properties for binning.  Other properties in [Datalib's binning ](https://github.com/vega/datalib/wiki/Statistics#dl_bins) such as `min`, `max`, `maxbins`, `step`, `steps`, `minstep`, `div` will be added once this is revised. 
 
 ### timeUnit
 
