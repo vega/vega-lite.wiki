@@ -9,11 +9,15 @@ Vega-lite currently supports single data source.  The data set can be specified 
 ### Inline Data
 
 When specifying inline values, the data object contains only one "values" object, which is an array of javascript Object that maps variable names to their values.  
-For example, a data table with two rows and two columns (`a` and `b`) might look like this:
+For example, a data table with two rows and two columns (`a` and `b`) in a spec might look like this:
 
 ```js
 {
-  values: [{"a":0, "b":3}, {"a":1, "b":5}]]
+  data: {
+    values: [{"a":0, "b":3}, {"a":1, "b":5}]]
+  },
+  encoding: …,
+  … 
 }
 ```
 
@@ -30,3 +34,5 @@ Alternatively, data can be specified from url using the following properties.
 __Pending Revision__: We are considering to support a subset of Vega transformations – notably map-based transforms for new value derivation [#37](https://github.com/vega/issues/37). 
 
 ## Data Transformation
+
+### Filter
