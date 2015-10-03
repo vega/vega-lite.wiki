@@ -119,16 +119,20 @@ __In Roadmap__: Support for other values such as `year-month`, `year-month-day`,
 
 __Pending Revision__: Time Unit Conversion might be consolidated with "calculated field" feature using vega/datalib's template syntax. 
 
-### aggregate
+### aggregate (to be renamed to "summarize")
 
 Vega-lite supports the following aggregation function: 
-`mean`, `sum`, `median`, `min`, `max`, `count`.  
+`mean`, `sum`, `median`, `min`, `max`, `count`. __<sup>1</sup>__  
 
-If at least one of the specified encoding channel contains aggregation, an `aggregate` data table will be computed from the original data table (after binning and time unit conversion) and the resulting visualization shows data from this `aggregate` table.  In this case, a field without aggregation function specified are treated as dimensions.  Data in the aggregate table are grouped by these dimensions.
+If at least one of the specified encoding channel contains aggregation, a summary data table (`aggregate`) will be computed from the source data table (after binning and time unit have been derived) and the resulting visualization shows data from this summary table.  In this case, all fields without aggregation function specified are treated as dimensions.  The summary statistics are grouped by these dimensions.
 
 If none of the specified encoding channel contains aggregation, no additional data table is created.
 
-<!-- After we test all of them, we should just point to datalib and say that we supports all aggregation in datalib. -->
+
+__<sup>1</sup>__ __In Roadmap__: 
+Other [summary functions supported in Vega's aggregate transform](https://github.com/vega/vega/wiki/Data-Transforms#-aggregate) will be added. [#448](../../issues/448)]
+
+__TODO__ Documenting aggregation, group by logic [#584](../../issues/584)]
 
 ### Scale
 
