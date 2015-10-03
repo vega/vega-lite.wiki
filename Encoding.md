@@ -1,9 +1,10 @@
-Vega-lite's `encoding` object is a key-value mapping between encoding channels (`x`,`y`, `row`, `col`, `color`, `size`, `shape`, `text`, `detail`) and [encoding field objects](#Field).
+Vega-lite's top-level `encoding` property is a key-value mapping between encoding channels (`x`,`y`, `row`, `col`, `color`, `size`, `shape`, `text`, `detail`) and encoding objects.
 
-Each encoding field object contains a reference to the variable by `name`, the variable's data `type`, its inline transformation including aggregation (`aggregate`), binning (`bin`), and time unit conversion (`timeUnit`).  In addition, the encoding field can contain optional configuration properties for `scale`, `axis`, and `legends` of the encoding channel.
+Each encoding object contains a field reference to the variable by `name` or a constant value `value`, the variable's data `type`, its inline transformation including aggregation (`aggregate`), binning (`bin`), and time unit conversion (`timeUnit`).  The encoding field can contain optional configuration properties for `scale`, `axis`, and `legends` of the encoding channel.  
 
-Here are the list of properties for an encoding field object:
+# Common Encoding Object Properties
 
+Here are the list of common properties for an encoding field object:
 
 | Property      | Type          | Description    |
 | :------------ |:-------------:| :------------- |
@@ -125,3 +126,8 @@ __In Roadmap__:
 Other applicable Vega legends properties will be added. [#181](../../issues/181)
 
 For now please see [legends json schema in schema.js](https://github.com/uwdata/vega-lite/blob/master/src/schema/schema.js#L265) 
+
+## sort
+
+# Channel Specific Properties
+
