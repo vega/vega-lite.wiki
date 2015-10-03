@@ -34,3 +34,5 @@ __Pending Revision__: We are considering to support a subset of Vega transformat
 ## Data Transformation
 
 ### Filter
+
+### Binning, Time Unit Conversion, Aggregation
