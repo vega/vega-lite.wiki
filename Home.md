@@ -164,9 +164,29 @@ Scales of quantitative fields are linear scales by default, but users can specif
 
 ### Axis
 
-_(Coming Soon)_
+Vega-lite's `axis` object supports the following [Vega axis properties](https://github.com/vega/vega/wiki/Axes#axis-properties)<sup>1</sup>:
+`format`, `grid`, `layer`, `orient`, `ticks`, `title`<sup>2</sup>, and `titleOffset`<sup>3</sup>.
+See [Vega documentation](https://github.com/vega/vega/wiki/Axes#axis-properties) for more information.  
 
-For now please see [axis json schema in schema.js](https://github.com/uwdata/vega-lite/blob/master/src/schema/schema.js#L145) 
+Moreover, Vega-lite supports the following additional axis properties.
+
+| Property        | Type          | Description    |
+| :------------   |:-------------:| :------------- |
+| maxLabelLength  | Integer       | Max length for axis labels. Longer labels are truncated. (25 by default.) |
+| labelAngle      | Integer       | Angle by which to rotate labels. Set to 0 to force horizontal.   |
+| titleMaxLength  | Integer       | Max length for axis title when the title is automatically generated from the field\'s description.  If the   |
+| titleOffset     | Integer       | Offset between the axis title and the axis.  |
+
+
+<sup>1</sup> __In Roadmap__: 
+Other applicable Vega axis properties will be added. [#181](../../issues/181)
+
+<sup>2</sup>
+If unspecified, axis's `title` is generated from the field's name and transformation function applied e.g, "field_name", "SUM(field_name)", "BIN(field_name)", "YEAR(field_name)".
+
+<sup>3</sup> 
+If unspecified, `titleOffset` is automatically determined. 
+__TODO: add detail about default behavior__ 
 
 ### Legends
 
