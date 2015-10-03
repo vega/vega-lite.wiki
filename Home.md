@@ -83,27 +83,27 @@ Here are the list of properties for an encoding field object:
 | :------------ |:-------------:| :------------- |
 | name          | String        | A field/variable from which to pull a data value.  __<sup>1</sup>__  |
 | type          | String        | Data Type (`Q` for quantitative, `O` for ordinal, `T` for temporal, and `N` for nominal).  __<sup>2</sup>__ |
-| bin           | Object        | Binning properties.  See [Binning](#Binning) |
-| timeUnit      | String        | Property for converting time unit (for ) |
-| aggregate     | String        | Aggregation function for the field (`mean`, `sum`, `median`, `min`, `max`, `count`) |
-| scale         | Object        | Configuration object for the encoding's scale   |
-| axis          | Object        | Configuration object for the encoding's axis    |
-| legends       | Object        | Configuration object for the encoding's legends |
+| [bin](#bin)             | Object        | Binning properties.  See [Binning](#Binning) |
+| [timeUnit](#timeunit)   | String        | Property for converting time unit (for ) |
+| [aggregate](#aggregate) | String        | Aggregation function for the field (`mean`, `sum`, `median`, `min`, `max`, `count`)  __<sup>1</sup>__|
+| [scale](#scale)         | Object        | Configuration object for the encoding's scale   |
+| [axis](#axis)           | Object        | Configuration object for the encoding's axis    |
+| [legends](#legends)     | Object        | Configuration object for the encoding's legends |
 
 __<sup>1</sup>__ __Pending Revision__ 
-`name` property will be renamed to `field` to be consistent with the rest of Vega universe.  [#480](/vega/vega-lite/issues/480)
+`name` and `aggregate` properties will be renamed to `field` and `summary` to be consistent with the rest of Vega projects.  [#480](/vega/vega-lite/issues/480)
 
 __<sup>2</sup>__ __Pending Revision__ 
-Consider other properties of variables including 
+We are considering other properties of variables including specifying primitive type. 
 
 
-### Binning
+### bin
 
 _(Coming Soon)_
 
 __Pending Revision__: We are revising how binning should be specified in Vega-lite and properties for binning.  
 
-### Time Unit
+### timeUnit
 
 `timeUnit` property can be specified for converting timeUnit for temporal field.  Current supported values for `timeUnit` are `year`, `month`, `day`, `date`, `hours`, `minutes`, `seconds`.
 
@@ -111,7 +111,7 @@ __In Roadmap__: Support for other values such as `year-month`, `year-month-day`,
 
 __Pending Revision__: Time Unit Conversion might be consolidated with "calculated field" feature using vega/datalib's template syntax. 
 
-### Aggregation
+### aggregate
 
 Vega-lite supports the following aggregation function: 
 `mean`, `sum`, `median`, `min`, `max`, `count`.  
