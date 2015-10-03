@@ -33,4 +33,47 @@ The `marktype` property also might become a part of `encoding` property.
 
 ## Using Vega-lite
 
-__(Coming Soon!)__ 
+Here is the bare minimum html file to get vega-lite working in a webpage.
+Basically, Vega-lite compiles a Vega-lite specification into a Vega specification and use Vega Runtime to display visualizations.  
+
+```html
+<!DOCTYPE html>
+  <meta charset="utf-8">
+
+  <script src="../lib/d3.min.js"></script>
+  <script src="../lib/vega1.5.js"></script>
+  <script src="../lib/vega-lite.js"></script>
+
+  <div id="vis"></div>
+
+  <script>
+
+    function parse(spec) {
+      vg.parse.spec(spec, function(chart) {
+        chart({el:"#vis"}).update(); });
+    }
+
+    var vlspec =
+      {
+        "data": {
+          "values": [
+            {"a":"A", "b":28}, {"a":"B", "b":55}, {"a":"C", "b":43},
+            {"a":"D", "b":91}, {"a":"E", "b":81}, {"a":"F", "b":53},
+            {"a":"G", "b":19}, {"a":"H", "b":87}, {"a":"I", "b":52}
+          ]
+        },
+        "marktype": "bar",
+        "encoding": {
+          "x": {"type": "O","name": "a"},
+          "y": {"type": "Q","name": "b"}
+        }
+      }
+
+    var vgspec = vl.compile(vlspec);
+    parse(vgspec);
+
+  </script>
+```
+
+__Pending Revision__:
+Vega-lite Compile API is under revision.  A better tutorial is coming soon.  
