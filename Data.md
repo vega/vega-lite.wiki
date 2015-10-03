@@ -1,5 +1,3 @@
-
-
 Akin to [Vega](/vega/vega)'s [data model](vega/vega/wiki/Data), the basic data model used by Vega is _tabular_ data, similar to a spreadsheet or database table. Individual data sets are assumed to contain a collection of records (or "rows"), which may contain any number of named data attributes (variables, or "columns").
 
 Vega-lite currently supports single data source.  The data set can be specified either through including the data inline or providing a URL from which to load the data.
@@ -8,7 +6,7 @@ Vega-lite currently supports single data source.  The data set can be specified 
 
 ### Inline Data
 
-When specifying inline values, the data object contains only one "values" object, which is an array of javascript Object that maps variable names to their values.  
+Inline Data can be specified using `values` property, which is an array of javascript Object that maps variable names to their values.  
 For example, a data table with two rows and two columns (`a` and `b`) in a spec might look like this:
 
 ```js
