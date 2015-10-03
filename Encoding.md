@@ -10,13 +10,13 @@ Here are the list of common properties for any encoding objects:
 | :------------ |:-------------:| :------------- |
 | name          | String        | A field/variable from which to pull a data value.  __<sup>1</sup>__  |
 | type          | String        | Data Type (`Q` for quantitative, `O` for ordinal, `T` for temporal, and `N` for nominal).  __<sup>2</sup>__ |
+| [axis](#axis)           | Object        | Configuration object for the encoding's axis    |
+| [legends](#legends)     | Object        | Configuration object for the encoding's legends |
+| [scale](#scale)         | Object        | Configuration object for the encoding's scale   |
+| [sort](#sort)           | Object        | Configuration object for the encoding's order   |
 | [bin](#bin)             | Object        | Binning properties.  See [Binning](#Binning) |
 | [timeUnit](#timeunit)   | String        | Property for converting time unit            |
 | [aggregate](#aggregate) | String        | Aggregation function for the field (`mean`, `sum`, `median`, `min`, `max`, `count`)  __<sup>1</sup>__|
-| [scale](#scale)         | Object        | Configuration object for the encoding's scale   |
-| [sort](#sort)           | Object        | Configuration object for the encoding's order   |
-| [axis](#axis)           | Object        | Configuration object for the encoding's axis    |
-| [legends](#legends)     | Object        | Configuration object for the encoding's legends |
 
 
 __<sup>1</sup>__ __Pending Revision__ 
@@ -37,7 +37,6 @@ A quantitative field's `bin` property object contains the following properties:
 | :------------ |:-------------:| :------------- |
 | maxbins       | Integer       | The maximum number of allowable bins.  See [Datalib's binning documentation](https://github.com/vega/datalib/wiki/Statistics#dl_bins) for more information |
 
-
 __Pending Revision__: We are revising how binning should be specified in Vega-lite and properties for binning.  Other properties in [Datalib's binning ](https://github.com/vega/datalib/wiki/Statistics#dl_bins) such as `min`, `max`, `maxbins`, `step`, `steps`, `minstep`, `div` will be added once this is revised. 
 
 ## timeUnit
@@ -56,7 +55,6 @@ Vega-lite supports the following aggregation function:
 If at least one of the specified encoding channel contains aggregation, a summary data table (`aggregate`) will be computed from the source data table (after binning and time unit have been derived) and the resulting visualization shows data from this summary table.  In this case, all fields without aggregation function specified are treated as dimensions.  The summary statistics are grouped by these dimensions.
 
 If none of the specified encoding channel contains aggregation, no additional data table is created.
-
 
 __<sup>1</sup>__ __In Roadmap__: 
 Other [summary functions supported in Vega's aggregate transform](https://github.com/vega/vega/wiki/Data-Transforms#-aggregate) will be added. [#448](../../issues/448)]
