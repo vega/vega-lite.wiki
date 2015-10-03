@@ -136,9 +136,33 @@ __TODO__ Documenting aggregation, group by logic [#584](../../issues/584)]
 
 ### Scale
 
-_(Coming Soon)_
+Vega-lite's `scale` object supports the following Vega scale properties:
 
-For now please see [scale json schema in schema.js](https://github.com/uwdata/vega-lite/blob/master/src/schema/schema.js#L91) 
+
+- [Vega Common Scale Properties](https://github.com/vega/vega/wiki/Scales#common-scale-properties): type and reverse.__<sup>1</sup>__
+
+
+- [Vega Quantitative Scale Properties](https://github.com/vega/vega/wiki/Scales#quantitative-scale-properties): nice and zero__<sup>1</sup>__
+
+
+See [Vega's documentation](https://github.com/vega/vega/wiki/Scales#common-scale-properties) for more information about these properties.  
+Properties with slightly different behavior in Vega-lite are listed below.  
+
+| Property      | Type          | Description    |
+| :------------ |:-------------:| :------------- |
+| type          | String        | The type of scale.  Currently only customizable for quantitative fields in Vega-lite.  If unspecified, the default value is linear. The supported quantitative scale types are linear, log, pow, sqrt, quantile, quantize, and threshold.  For ordinal and nominal fields, the value is always ordinal. For dates and times the value should be time or utc (for UTC time). |
+
+
+
+Moreover, Vega-lite has the following additional scale properties:
+
+| Property      | Type          | Description    |
+| :------------ |:-------------:| :------------- |
+| useRawDomain  | Boolean       | Use the raw data instead of summary data for scale domain (Only for aggregated field).  Note that this option does not work with sum or count aggregate as they could have a substantially larger scale range. |
+
+__<sup>1</sup>__ __In Roadmap__: 
+Other applicable Vega scale properties will be added. [#181](../../issues/181)
+
 
 ### Axis
 
