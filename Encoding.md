@@ -9,6 +9,7 @@ Here are the list of common properties for any encoding objects:
 | Property      | Type          | Description    |
 | :------------ |:-------------:| :------------- |
 | name          | String        | A field/variable from which to pull a data value.  __<sup>1</sup>__  |
+| value         | String|Integer|                                            |
 | type          | String        | Data Type (`Q` for quantitative, `O` for ordinal, `T` for temporal, and `N` for nominal).  __<sup>2</sup>__ |
 | [axis](#axis)           | Object        | Configuration object for the encoding's axis    |
 | [legends](#legends)     | Object        | Configuration object for the encoding's legends |
