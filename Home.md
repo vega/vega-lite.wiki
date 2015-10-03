@@ -1,6 +1,3 @@
-<!--__TODO: Intro__-->
-
-## Vega-lite Specification
 
 A Vega-lite specification is a JSON object that describes a
 single data source (`data`), a mark type (`marktype`), key-value
