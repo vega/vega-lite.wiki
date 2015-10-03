@@ -14,8 +14,10 @@ Here are the list of common properties for any encoding objects:
 | [timeUnit](#timeunit)   | String        | Property for converting time unit            |
 | [aggregate](#aggregate) | String        | Aggregation function for the field (`mean`, `sum`, `median`, `min`, `max`, `count`)  __<sup>1</sup>__|
 | [scale](#scale)         | Object        | Configuration object for the encoding's scale   |
+| [sort](#sort)           | Object        | Configuration object for the encoding's order   |
 | [axis](#axis)           | Object        | Configuration object for the encoding's axis    |
 | [legends](#legends)     | Object        | Configuration object for the encoding's legends |
+
 
 __<sup>1</sup>__ __Pending Revision__ 
 `name` and `aggregate` properties will be renamed to `field` and `summary` to be consistent with the rest of Vega projects.  [#480](/vega/vega-lite/issues/480)
@@ -130,4 +132,3 @@ For now please see [legends json schema in schema.js](https://github.com/uwdata/
 ## sort
 
 # Channel Specific Properties
-
