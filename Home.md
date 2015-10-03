@@ -129,26 +129,19 @@ If none of the specified encoding channel contains aggregation, no additional da
 __<sup>1</sup>__ __In Roadmap__: 
 Other [summary functions supported in Vega's aggregate transform](https://github.com/vega/vega/wiki/Data-Transforms#-aggregate) will be added. [#448](../../issues/448)]
 
-__TODO__ Documenting aggregation, group by logic [#584](../../issues/584)]
 
 ### Scale
 
 Vega-lite's `scale` object supports the following Vega scale properties:
 
 
-- [Vega Common Scale Properties](https://github.com/vega/vega/wiki/Scales#common-scale-properties): type and reverse.__<sup>1</sup>__
+- [Vega Common Scale Properties](https://github.com/vega/vega/wiki/Scales#common-scale-properties)__<sup>2</sup>__: `type`__<sup>1</sup>__ and `reverse`
 
 
-- [Vega Quantitative Scale Properties](https://github.com/vega/vega/wiki/Scales#quantitative-scale-properties): nice and zero__<sup>1</sup>__
+- [Vega Quantitative Scale Properties](https://github.com/vega/vega/wiki/Scales#quantitative-scale-properties)__<sup>2</sup>__: `nice` and `zero`
 
 
 See [Vega's documentation](https://github.com/vega/vega/wiki/Scales#common-scale-properties) for more information about these properties.  
-Properties with slightly different behavior in Vega-lite are listed below.  
-
-| Property      | Type          | Description    |
-| :------------ |:-------------:| :------------- |
-| type          | String        | The type of scale.  Currently only customizable for quantitative fields in Vega-lite.  If unspecified, the default value is linear. The supported quantitative scale types are linear, log, pow, sqrt, quantile, quantize, and threshold.  For ordinal and nominal fields, the value is always ordinal. For dates and times the value should be time or utc (for UTC time). |
-
 
 
 Moreover, Vega-lite has the following additional scale properties:
@@ -159,6 +152,14 @@ Moreover, Vega-lite has the following additional scale properties:
 
 __<sup>1</sup>__ __In Roadmap__: 
 Other applicable Vega scale properties will be added. [#181](../../issues/181)
+
+
+__<sup>2</sup>__
+Vega-lite automatically determines scale's `type` based on the field's data type.  
+By default, scales of nominal and ordinal fields are ordinal scales.  
+Scales of time fields are time scales if time unit conversion is not applied. 
+Scales of quantitative fields are linear scales by default, but users can specify `type` property to use other types of quantitative scale.
+
 
 
 ### Axis
