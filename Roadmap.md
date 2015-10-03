@@ -1,7 +1,7 @@
 # 0.8
 
-- Migrate to Vega 2
-- Revise syntax to be consistent with Vega and Datalib
+- Migrate to Vega 2 [#459](../../issues/459)
+- Revise syntax to be consistent with Vega and Datalib [#480](../../issues/480)
 
 # 1.0
 
