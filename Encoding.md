@@ -10,7 +10,7 @@ Here are the list of properties for an encoding field object:
 | name          | String        | A field/variable from which to pull a data value.  __<sup>1</sup>__  |
 | type          | String        | Data Type (`Q` for quantitative, `O` for ordinal, `T` for temporal, and `N` for nominal).  __<sup>2</sup>__ |
 | [bin](#bin)             | Object        | Binning properties.  See [Binning](#Binning) |
-| [timeUnit](#timeunit)   | String        | Property for converting time unit (for ) |
+| [timeUnit](#timeunit)   | String        | Property for converting time unit            |
 | [aggregate](#aggregate) | String        | Aggregation function for the field (`mean`, `sum`, `median`, `min`, `max`, `count`)  __<sup>1</sup>__|
 | [scale](#scale)         | Object        | Configuration object for the encoding's scale   |
 | [axis](#axis)           | Object        | Configuration object for the encoding's axis    |
