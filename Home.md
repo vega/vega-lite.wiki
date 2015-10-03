@@ -192,6 +192,9 @@ __TODO: add detail about default behavior__
 
 _(Coming Soon)_
 
+__In Roadmap__: 
+Other applicable Vega legends properties will be added. [#181](../../issues/181)
+
 For now please see [legends json schema in schema.js](https://github.com/uwdata/vega-lite/blob/master/src/schema/schema.js#L265) 
 
 ## Config
