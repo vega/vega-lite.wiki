@@ -38,41 +38,40 @@ Basically, Vega-lite compiles a Vega-lite specification into a Vega specificatio
 
 ```html
 <!DOCTYPE html>
-  <meta charset="utf-8">
+<meta charset="utf-8">
 
-  <script src="../lib/d3.min.js"></script>
-  <script src="../lib/vega1.5.js"></script>
-  <script src="../lib/vega-lite.js"></script>
+<script src="../lib/d3.min.js"></script>
+<script src="../lib/vega1.5.js"></script>
+<script src="../lib/vega-lite.js"></script>
 
-  <div id="vis"></div>
+<div id="vis"></div>
 
-  <script>
+<script>
 
-    function parse(spec) {
-      vg.parse.spec(spec, function(chart) {
-        chart({el:"#vis"}).update(); });
-    }
+function parse(spec) {
+  vg.parse.spec(spec, function(chart) {
+    chart({el:"#vis"}).update(); });
+}
 
-    var vlspec =
-      {
-        "data": {
-          "values": [
-            {"a":"A", "b":28}, {"a":"B", "b":55}, {"a":"C", "b":43},
-            {"a":"D", "b":91}, {"a":"E", "b":81}, {"a":"F", "b":53},
-            {"a":"G", "b":19}, {"a":"H", "b":87}, {"a":"I", "b":52}
-          ]
-        },
-        "marktype": "bar",
-        "encoding": {
-          "x": {"type": "O","name": "a"},
-          "y": {"type": "Q","name": "b"}
-        }
+var vlspec = {
+      "data": {
+        "values": [
+          {"a":"A", "b":28}, {"a":"B", "b":55}, {"a":"C", "b":43},
+          {"a":"D", "b":91}, {"a":"E", "b":81}, {"a":"F", "b":53},
+          {"a":"G", "b":19}, {"a":"H", "b":87}, {"a":"I", "b":52}
+        ]
+      },
+      "marktype": "bar",
+      "encoding": {
+        "x": {"type": "O","name": "a"},
+        "y": {"type": "Q","name": "b"}
       }
+    };
 
-    var vgspec = vl.compile(vlspec);
-    parse(vgspec);
+var vgspec = vl.compile(vlspec);
+parse(vgspec);
 
-  </script>
+</script>
 ```
 
 __Pending Revision__:
