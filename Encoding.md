@@ -1,6 +1,6 @@
-Vega-lite's top-level `encoding` property is a key-value mapping between encoding channels (`x`,`y`, `row`, `col`, `color`, `size`, `shape`, `text`, `detail`) and encoding property objects.
+Vega-lite's top-level `encoding` property is a key-value mapping between encoding channels (`x`,`y`, `row`, `col`, `color`, `size`, `shape`, `text`, `detail`) and encoding property definitions.
 
-Each encoding property object contains:
+Each encoding property definition object contains:
 - a field reference to the variable by `name` or a constant value `value`
 - the variable's data `type`
 - its inline transformation including aggregation (`aggregate`), binning (`bin`), and time unit conversion (`timeUnit`).  
@@ -10,7 +10,7 @@ __TODO: add missing parameters__
 
 # Common Encoding Properties
 
-Here are the list of common encoding properties:
+Here are the list of common properties of the encoding property definition object:
 
 | Property      | Type          | Description    |
 | :------------ |:-------------:| :------------- |
@@ -35,7 +35,7 @@ We are considering other properties of variables including specifying primitive 
 
 ## bin
 
-Each field can be binned by specifying a `bin` property object.  
+Each field can be binned by specifying a `bin` property definition object.  
 If `bin` is `undefined`, no binning is applied. 
 
 A quantitative field's `bin` property object contains the following properties:
