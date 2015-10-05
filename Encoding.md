@@ -10,7 +10,7 @@ __TODO: add missing parameters__
 
 # Common Encoding Properties
 
-Here are the list of common properties for any encoding objects:
+Here are the list of common encoding properties:
 
 | Property      | Type          | Description    |
 | :------------ |:-------------:| :------------- |
