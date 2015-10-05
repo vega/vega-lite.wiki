@@ -1,6 +1,12 @@
 Vega-lite's top-level `encoding` property is a key-value mapping between encoding channels (`x`,`y`, `row`, `col`, `color`, `size`, `shape`, `text`, `detail`) and encoding property objects.
 
-Each encoding object contains a field reference to the variable by `name` or a constant value `value`, the variable's data `type`, its inline transformation including aggregation (`aggregate`), binning (`bin`), and time unit conversion (`timeUnit`).  The encoding field can contain optional configuration properties for `scale`, `axis`, and `legends` of the encoding channel.  
+Each encoding property object contains:
+- a field reference to the variable by `name` or a constant value `value`
+- the variable's data `type`
+- its inline transformation including aggregation (`aggregate`), binning (`bin`), and time unit conversion (`timeUnit`).  
+- optional configuration properties for `scale`, `axis`, and `legends` of the encoding channel.  
+
+__TODO: add missing parameters__
 
 # Common Encoding Properties
 
