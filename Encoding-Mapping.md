@@ -1,4 +1,4 @@
-Vega-lite's top-level `encoding` property is a key-value mapping between encoding channels (`x`,`y`, `row`, `col`, `color`, `size`, `shape`, `text`, `detail`) and encoding property definitions.
+Vega-lite's top-level `encoding`<sup>1</sup> property is a key-value mapping between encoding channels (`x`,`y`, `row`, `col`, `color`, `size`, `shape`, `text`, `detail`) and encoding property definitions.
 
 Each encoding property definition object contains:
 - a field reference to the variable by `name` or a constant value `value`
@@ -7,6 +7,9 @@ Each encoding property definition object contains:
 - optional configuration properties for `scale`, `axis`, and `legends` of the encoding channel.  
 
 __TODO: add missing parameters__
+
+__<sup>1</sup>__ __Pending Revision__ 
+`encoding` properties might be renamed to `mapping` [#607](/vega/vega-lite/issues/607).
 
 # Common Encoding Properties
 
