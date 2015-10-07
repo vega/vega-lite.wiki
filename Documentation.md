@@ -18,7 +18,7 @@ In the current version, Vega-lite specification<sup>1</sup> is a JSON object tha
 | [data](Data)         | Object        | An object describing data source |
 | [filter](https://github.com/vega/vega-lite/wiki/Data#filter)<sup>2</sup>    | Array         | Array of predicates for filtering data.|
 | marktype<sup>3</sup>             | String        | The mark type.  Currently Vega-lite supports `bar`, `line`, `area`, `point`, and `text` (text table). |
-| [encoding](Encoding)| Object        | key-value mapping between encoding channels and encoding object |
+| [encoding](Encoding Mapping)| Object        | key-value mapping between encoding channels and encoding object |
 | config   | Object        | Configuration object.  (__Documentation Coming Soon__ -- for now please see [config json schema in schema.js](https://github.com/uwdata/vega-lite/blob/master/src/schema/schema.js#L573)) |
 
 
