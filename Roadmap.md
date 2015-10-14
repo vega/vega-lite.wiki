@@ -20,12 +20,15 @@
 
 - Better Bin Scale/Axis [#354](../issues/354)
 - Handling Null Values 
-- Dealing with Empty Groups [#523](../issues/523) 
+- Dealing with Empty Groups (in facet [#523](../issues/523), in area [#307](../issues/307))
 - Layering [#585](../issues/585) (Or 1.1?)
 - Support all applicable Vega scale, legend, and axis properties [#181](../issues/181)
-- ~~Post-aggregation Filtering [#117](/vega/vega-lite/issues/117)~~
+- Eliminate fractional widths [#37](../issues/37)
 
+- Migrating editor to vega-editor [#487](../issues/487)
 - Quick Start Guides [#548](../issues/548) & Complete Documentation
+
+- ~~Post-aggregation Filtering [#117](/vega/vega-lite/issues/117)~~
 
 # 1.1 Composition
 - Nesting
