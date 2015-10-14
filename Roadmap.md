@@ -1,10 +1,11 @@
 # 0.8.1
 
 - Migrate to Vega 2 [#459](../../issues/459)
-- Formula Transform/Calculated Field [#37](../../issues/37)
+- Formula Transform/Calculated Field [#451](../../issues/451)
 
 # 0.8.2
 - Revise syntax to be consistent with Vega and Datalib [#480](../../issues/480)
+- Test by comparing Vega output.  [#437](../../issues/437)
 
 # 0.9
 - Eliminate Stats
