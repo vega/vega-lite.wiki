@@ -1,14 +1,14 @@
-# 0.8.1 Migrating to Vega 2
+## 0.8.1 Migrating to Vega 2
 
 - Migrate to Vega 2 [#459](../issues/459)
 - Formula Transform/Calculated Field [#451](../issues/451)
 
-# 0.8.2 Syntax Consistency
+## 0.8.2 Syntax Consistency
 
 - Revise syntax to be consistent with Vega and Datalib [#480](../issues/480)
 - Test by comparing Vega output.  [#437](../issues/437)
 
-# 0.9 Optimizing Vega Output
+## 0.9 Optimizing Vega Output
 
 - Eliminate Stats [#648](../issues/648)
 - Make Stats Optional Input for the compile function [#465](../issues/465)
@@ -16,7 +16,7 @@
 - Eliminate Constant Value produced in the layout [#618](../issues/618)
   - Eliminate fixed domain value for binned field [#614](../issues/614)
 
-# 1.0 First Release
+## 1.0 First Release
 
 - Better Bin Scale/Axis [#354](../issues/354)
 - Handling Null Values 
@@ -30,6 +30,6 @@
 
 - ~~Post-aggregation Filtering [#117](/vega/vega-lite/issues/117)~~
 
-# 1.1 Composition
+## 1.1 Composition
 - Nesting
 - Juxtaposing
