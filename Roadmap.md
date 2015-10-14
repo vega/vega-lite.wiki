@@ -6,6 +6,7 @@
 ## 0.8.2 Syntax Consistency
 
 - Revise syntax to be consistent with Vega and Datalib [#480](../issues/480)
+- Freeze syntax
 - Test by comparing Vega output.  [#437](../issues/437)
 
 ## 0.9 Optimizing Vega Output
