@@ -13,12 +13,19 @@
 - Eliminate Stats [#648](../issues/648)
 - Make Stats Optional Input for the compile function [#465](../issues/465)
 - Make Data Type Specification Optional [#512](/vega/vega-lite/issues/512) and Revise Data Type specification
+- Eliminate Constant Value produced in the layout [#618](../issues/618)
+  - Eliminate fixed domain value for binned field [#614](../issues/614)
 
 # 1.0 First Release
 
+- Better Bin Scale/Axis [#354](../issues/354)
+- Handling Null Values 
+- Dealing with Empty Groups [#523](../issues/523) 
 - Layering [#585](../issues/585) (Or 1.1?)
 - Support all applicable Vega scale, legend, and axis properties [#181](../issues/181)
 - ~~Post-aggregation Filtering [#117](/vega/vega-lite/issues/117)~~
+
+- Quick Start Guides [#548](../issues/548) & Complete Documentation
 
 # 1.1 Composition
 - Nesting
