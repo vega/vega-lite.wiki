@@ -31,6 +31,10 @@
 
 - ~~Post-aggregation Filtering [#117](/vega/vega-lite/issues/117)~~
 
-## 1.1 Composition
+## Post 1.0 Major Features
+
+### Composition
 - Nesting
 - Juxtaposing
+
+### Interactions
