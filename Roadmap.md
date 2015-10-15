@@ -3,7 +3,7 @@
 - Migrate to Vega 2 [#459](../issues/459)
 - Formula Transform/Calculated Field [#451](../issues/451)
 
-## 0.8.1 Syntax Consistency
+## 0.8.1 Syntax Revision
 
 - Revise syntax to be consistent with Vega and Datalib [#480](../issues/480)
 - Freeze majority of 1.0 syntax (with some look-ahead toward post 1.0 features).
