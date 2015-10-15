@@ -17,7 +17,7 @@
 - Eliminate Constant Value produced in the layout [#618](../issues/618)
   - Eliminate fixed domain value for binned field [#614](../issues/614)
 
-## 1.0 First Release
+## 1.0 
 
 - Better Bin Scale/Axis [#354](../issues/354)
 - Handling Null Values 
