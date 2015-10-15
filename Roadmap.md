@@ -1,4 +1,4 @@
-## 0.8.0 Migrating to Vega 2
+## 0.8.0 Migrating to Vega 2 (Producing Working Vega 2 Spec)
 
 - Migrate to Vega 2 [#459](../issues/459)
 - Formula Transform/Calculated Field [#451](../issues/451)
