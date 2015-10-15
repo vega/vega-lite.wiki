@@ -1,15 +1,15 @@
-## 0.8.0 Migrating to Vega 2 (Producing Working Vega 2 Spec)
+## 0.8 Migrating to Vega 2 (Producing Working Vega 2 Spec)
 
 - Migrate to Vega 2 [#459](../issues/459)
 - Formula Transform/Calculated Field [#451](../issues/451)
 
-## 0.8.1 Syntax Revision
+## 0.9 Syntax Revision & Freeze
 
 - Revise syntax to be consistent with Vega and Datalib [#480](../issues/480)
 - Freeze majority of 1.0 syntax (with some look-ahead toward post 1.0 features).
 - Add test for comparing Vega output.  [#437](../issues/437)
 
-## 0.9 Optimizing Vega Output
+## 0.10 Optimizing Vega Output
 
 - Eliminate Stats [#648](../issues/648)
 - Make Stats Optional Input for the compile function [#465](../issues/465)
