@@ -5,7 +5,7 @@
 
 ## 0.9 Syntax Revision & Freeze
 
-- Revise syntax to be consistent with Vega and Datalib [#480](../issues/480)
+- Revise syntax to be consistent with Vega and Datalib [#480](../issues/480) and [other issues in milestone 0.9](https://github.com/vega/vega-lite/issues?q=is%3Aopen+is%3Aissue+milestone%3A%220.9+Syntax+Revision+%26+Freeze%22)
 - Freeze majority of 1.0 syntax (with some look-ahead toward post 1.0 features).
 - Add test for comparing Vega output.  [#437](../issues/437)
 
