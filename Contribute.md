@@ -37,8 +37,9 @@ Other useful features include:
 
 
 ## Interactions
+<!--
 - Leverage [vega2](https://github.com/uwdata/vega/tree/v2)’s interaction to include basic interactions including selecting data point legends (and highlights), brushing area (for points), brushing axis. (for bar?).
-
+-->
 - Create data management toolkit for view coordination in vega-lite-based applications such as
 [PoleStar](https://github.com/uwdata/polestar) and
 [Voyager](https://github.com/uwdata/voyager)
