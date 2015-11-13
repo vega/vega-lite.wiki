@@ -58,6 +58,7 @@ In Vega-lite, we current have simple layout algorithm for visualizations.  There
 
 - Implement wrapped/table layout for small multiples ([#393](https://github.com/uwdata/vega-lite/issues/393))
 
+- Implement Labeling
 
 - Implement Dynamic Opacity Optimization (e.g. [for Scatter Plots](www.autodeskresearch.com/publications/overplotting
 ))
