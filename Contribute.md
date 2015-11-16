@@ -21,8 +21,6 @@ A number of [issues with “easy” labels](https://github.com/uwdata/vega-lite/
 
 ## Facilitate Vega-lite Sharing
 
-- Develop a simple viewer for code examples shown on [Github Gist](http://gist.github.com) (equivalent of [bl.ocks.org](http://bl.ocks.org/)) for Vega and Vega-lite.
-
 - Add command line utility.  Simply add a node script that compiles vega-lite specs into vega specs and use vega’s command line to produce images. [#34](https://github.com/uwdata/vega-lite/issues/34)
 
 ## Geographic Data and Map - [#74](https://github.com/uwdata/vega-lite/issues/74)
