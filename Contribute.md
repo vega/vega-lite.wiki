@@ -20,10 +20,12 @@ A number of [issues with “easy” labels](https://github.com/uwdata/vega-lite/
 (https://groups.google.com/forum/#!forum/vega-lite).
 
 ## More types of Graphics
-- Box Plots [#220](https://github.com/uwdata/vega-lite/issues/220)
-- Violin Plots
+- [Box Plots #220](https://github.com/uwdata/vega-lite/issues/220)
 - Polar Coordinate ([#408](https://github.com/uwdata/vega-lite/issues/408))
 - Tree Map
+- [Gantt Chart #686](https://github.com/vega/vega-lite/issues/686)
+- Violin Plots
+
 - Bubble Charts - (This also requires writing a bubble layout in Vega)
 - Geographic Data and Map - [#74](https://github.com/uwdata/vega-lite/issues/74)
   - (Basic) extend Vega-Lite to support geographic coordinate (latitude and longitude) and geographic projection and support TopoJSON and GeoJSON for rendering map geometry.  
