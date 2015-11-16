@@ -29,6 +29,7 @@ A number of [issues with “easy” labels](https://github.com/uwdata/vega-lite/
   - (Basic) extend Vega-Lite to support geographic coordinate (latitude and longitude) and geographic projection and support TopoJSON and GeoJSON for rendering map geometry.  
   - (Advance) Adding Zooming and Panning Interaction using vega2 could be very helpful.
   - Extend [DataLib](http://github.com/vega/datalib) for converting commonly used geographic information (such as Address, State, Country)
+- Jittering [#396](https://github.com/vega/vega-lite/issues/396)
 
 ## Optimizing Layout and Aesthetics
 
