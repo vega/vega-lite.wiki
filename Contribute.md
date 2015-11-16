@@ -1,6 +1,6 @@
-**Help us develop Vega-lite and its applications!**
+**Help us develop Vega-Lite and its applications!**
 
-Interested in helping to improve Vega-lite?
+Interested in helping to improve Vega-Lite?
 Here are some ways to contribute.
 
 - Find a bug? Report it as [an issue](https://github.com/uwdata/vega-lite/issues).
@@ -11,7 +11,7 @@ When filing a a new issue, please include sufficient details that others can rep
 
 - Fix [bugs](https://github.com/uwdata/vega-lite/labels/bugs) and send a pull request!
 
-- Help us extend Vega-lite. There are a number of issues that we have labeled as [help-wanted issues](https://github.com/uwdata/vega-lite/issues?q=is%3Aopen+label%3A%22help-wanted%22) that could benefit from your help!
+- Help us extend Vega-Lite. There are a number of issues that we have labeled as [help-wanted issues](https://github.com/uwdata/vega-lite/issues?q=is%3Aopen+label%3A%22help-wanted%22) that could benefit from your help!
 A number of [issues with “easy” labels](https://github.com/uwdata/vega-lite/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Ahelp-wanted+label%3Aeasy) are probably simple to begin with. 
 
 - If you have time for a small, self-contained project or need an idea for a class project at school, we also list a number of self-contained project ideas below.
@@ -20,13 +20,9 @@ A number of [issues with “easy” labels](https://github.com/uwdata/vega-lite/
 
 ## Geographic Data and Map - [#74](https://github.com/uwdata/vega-lite/issues/74)
 
-One possible project is to extend vega-lite to support geographic data. First, extend Vega-lite to support geographic coordinate (latitude and longitude) and geographic projection and support TopoJSON and GeoJSON for rendering map geometry.  Adding Zooming and Panning Interaction using vega2 could be very helpful.
-
-Other useful features include:
-
-- Automatically determining area to show.
-- Extend DataLib for convert commonly used geographic information (such as Address, State, Country)
-- Add helper for using color palette from ColorBrewer.
+- (Basic) extend Vega-Lite to support geographic coordinate (latitude and longitude) and geographic projection and support TopoJSON and GeoJSON for rendering map geometry.  
+- (Advance) Adding Zooming and Panning Interaction using vega2 could be very helpful.
+- Extend [DataLib](http://github.com/vega/datalib) for converting commonly used geographic information (such as Address, State, Country)
 
 ## Statistical Graphics
 - Box Plots [#220](https://github.com/uwdata/vega-lite/issues/220)
@@ -36,11 +32,11 @@ Other useful features include:
 
 - Polar Coordinate ([#408](https://github.com/uwdata/vega-lite/issues/408))
 - Tree Map
-- Bubble Charts
+- Bubble Charts - (This also requires writing a bubble layout in Vega)
 
 ## Optimizing Layout and Aesthetics
 
-In Vega-lite, we current have simple layout algorithm for visualizations.  There are a number of possible extensions.
+In Vega-Lite, we current have simple layout algorithm for visualizations.  There are a number of possible extensions.
 
 - [#33](https://github.com/uwdata/vega-lite/issues/33) — **Chart Nesting** -- currently row/column faceting generate children cells using cross operator.  Implementing nesting operator would produce more efficient layout.  (See [Tableau’s VizQL](http://www.tableausoftware.com/products/technology) and
 [Wilkinson’s Grammar of Graphics](http://books.google.com/books/about/The_Grammar_of_Graphics.html?id=_kRX4LoFfGQC))
@@ -57,7 +53,7 @@ In Vega-lite, we current have simple layout algorithm for visualizations.  There
 
 - Optimize number of ticks on the axes.
 
-- Augment Vega-lite with constraint-based layout for building dashboard
+- Augment Vega-Lite with constraint-based layout for building dashboard
 
 <!--
 ## Interactions
@@ -77,9 +73,9 @@ Some features will require you to implement new transformation in vega first.
 
 - For example, add more binning techniques such as [hexagonal binning](http://bl.ocks.org/mbostock/4248145).
 
-## Help Improve Vega-lite Applications
+## Help Improve Vega-Lite Applications
 
-Vega-lite grammar enables a number of applications including user interface tools ([PoleStar](https://github.com/uwdata/polestar) and [Voyager](https://github.com/uwdata/voyager)) and visualization recommender ([Compass](https://github.com/uwdata/compass)).  Look at their contribute pages if you are interested!
+Vega-Lite grammar enables a number of applications including user interface tools ([PoleStar](https://github.com/uwdata/polestar) and [Voyager](https://github.com/uwdata/voyager)) and visualization recommender ([Compass](https://github.com/uwdata/compass)).  Look at their contribute pages if you are interested!
 
 - [PoleStar: Contribute](https://github.com/uwdata/polestar/wiki/Contribute)
 - [Voyager: Contribute](https://github.com/uwdata/voyager/wiki/Contribute)
