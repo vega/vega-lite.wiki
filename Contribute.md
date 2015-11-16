@@ -33,6 +33,10 @@ A number of [issues with “easy” labels](https://github.com/uwdata/vega-lite/
   - Extend [DataLib](http://github.com/vega/datalib) for converting commonly used geographic information (such as Address, State, Country)
 - Jittering [#396](https://github.com/vega/vega-lite/issues/396)
 
+## Testing and Improving
+- Testing and improving temporal data support
+- Testing and improving text encoding
+
 ## Optimizing Layout and Aesthetics
 
 - Implement Labeling
