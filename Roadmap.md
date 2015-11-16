@@ -1,8 +1,3 @@
-## 0.8 Migrating to Vega 2 (Producing Working Vega 2 Spec)
-
-- Migrate to Vega 2 [#459](../issues/459)
-- Formula Transform/Calculated Field [#451](../issues/451)
-
 ## 0.9 Syntax Revision & Freeze
 
 - Revise syntax to be consistent with Vega and Datalib [#480](../issues/480)
