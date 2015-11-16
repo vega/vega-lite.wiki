@@ -32,20 +32,15 @@ Other useful features include:
 - Extend DataLib for convert commonly used geographic information (such as Address, State, Country)
 - Add helper for using color palette from ColorBrewer.
 
+## Statistical Graphics
+- Box Plots [#220](https://github.com/uwdata/vega-lite/issues/220)
+- Violin Plots
 
-## Interactions
-<!--
-- Leverage [vega2](https://github.com/uwdata/vega/tree/v2)’s interaction to include basic interactions including selecting data point legends (and highlights), brushing area (for points), brushing axis. (for bar?).
--->
-- Create data management toolkit for view coordination in vega-lite-based applications such as
-[PoleStar](https://github.com/uwdata/polestar) and
-[Voyager](https://github.com/uwdata/voyager)
+## Other type of Graphics
 
-
-## More Complex Graphics
-- Scatterplot Matrix
 - Polar Coordinate ([#408](https://github.com/uwdata/vega-lite/issues/408))
-- Statistical Graphics such as Box Plots ([#220](https://github.com/uwdata/vega-lite/issues/220)), Violin Plots.
+- Tree Map
+- Bubble Charts
 
 ## Optimizing Layout and Aesthetics
 
@@ -56,7 +51,7 @@ In Vega-lite, we current have simple layout algorithm for visualizations.  There
 
 - Implement wrapped/table layout for small multiples ([#393](https://github.com/uwdata/vega-lite/issues/393))
 
-- Implement Labeling
+- ** Implement Labeling
 
 - Implement Dynamic Opacity Optimization (e.g. [for Scatter Plots](www.autodeskresearch.com/publications/overplotting
 ))
@@ -67,6 +62,15 @@ In Vega-lite, we current have simple layout algorithm for visualizations.  There
 - Optimize number of ticks on the axes.
 
 - Augment Vega-lite with constraint-based layout for building dashboard
+
+<!--
+## Interactions
+- Leverage [vega2](https://github.com/uwdata/vega/tree/v2)’s interaction to include basic interactions including selecting data point legends (and highlights), brushing area (for points), brushing axis. (for bar?).
+- Create data management toolkit for view coordination in vega-lite-based applications such as
+[PoleStar](https://github.com/uwdata/polestar) and
+[Voyager](https://github.com/uwdata/voyager)
+-->
+
 
 ## Extend Vega
 
