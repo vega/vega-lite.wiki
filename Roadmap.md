@@ -15,7 +15,6 @@
 
 ## 1.0 
 
-- Better Bin Scale/Axis [#354](../issues/354)
 - Handling Null Values 
 - Dealing with Empty Groups (in facet [#523](../issues/523), in area [#307](../issues/307))
 - Layering [#585](../issues/585) (Or 1.1?)
