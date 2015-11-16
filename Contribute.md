@@ -18,8 +18,7 @@ A number of [issues with “easy” labels](https://github.com/uwdata/vega-lite/
 
 - If you have any questions, please feel free to post a question in our [discussion group](https://groups.google.com/forum/#!forum/vega-lite).
 
-
-## Facilitate Vega-lite Sharing
+## Command Line
 
 - Add command line utility.  Simply add a node script that compiles vega-lite specs into vega specs and use vega’s command line to produce images. [#34](https://github.com/uwdata/vega-lite/issues/34)
 
