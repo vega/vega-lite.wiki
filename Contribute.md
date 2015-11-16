@@ -16,34 +16,23 @@ A number of [issues with “easy” labels](https://github.com/uwdata/vega-lite/
 
 - If you have time for a small, self-contained project or need an idea for a class project at school, we also list a number of self-contained project ideas below.
 
-- If you have any questions, please feel free to post a question in our [discussion group](https://groups.google.com/forum/#!forum/vega-lite).
+- If you have any questions, please feel free to post a question in our [discussion group]
+(https://groups.google.com/forum/#!forum/vega-lite).
 
-## Geographic Data and Map - [#74](https://github.com/uwdata/vega-lite/issues/74)
-
-- (Basic) extend Vega-Lite to support geographic coordinate (latitude and longitude) and geographic projection and support TopoJSON and GeoJSON for rendering map geometry.  
-- (Advance) Adding Zooming and Panning Interaction using vega2 could be very helpful.
-- Extend [DataLib](http://github.com/vega/datalib) for converting commonly used geographic information (such as Address, State, Country)
-
-## Statistical Graphics
+## More types of Graphics
 - Box Plots [#220](https://github.com/uwdata/vega-lite/issues/220)
 - Violin Plots
-
-## Other type of Graphics
-
 - Polar Coordinate ([#408](https://github.com/uwdata/vega-lite/issues/408))
 - Tree Map
 - Bubble Charts - (This also requires writing a bubble layout in Vega)
+- Geographic Data and Map - [#74](https://github.com/uwdata/vega-lite/issues/74)
+  - (Basic) extend Vega-Lite to support geographic coordinate (latitude and longitude) and geographic projection and support TopoJSON and GeoJSON for rendering map geometry.  
+  - (Advance) Adding Zooming and Panning Interaction using vega2 could be very helpful.
+  - Extend [DataLib](http://github.com/vega/datalib) for converting commonly used geographic information (such as Address, State, Country)
 
 ## Optimizing Layout and Aesthetics
 
-In Vega-Lite, we current have simple layout algorithm for visualizations.  There are a number of possible extensions.
-
-- [#33](https://github.com/uwdata/vega-lite/issues/33) — **Chart Nesting** -- currently row/column faceting generate children cells using cross operator.  Implementing nesting operator would produce more efficient layout.  (See [Tableau’s VizQL](http://www.tableausoftware.com/products/technology) and
-[Wilkinson’s Grammar of Graphics](http://books.google.com/books/about/The_Grammar_of_Graphics.html?id=_kRX4LoFfGQC))
-
-- Implement wrapped/table layout for small multiples ([#393](https://github.com/uwdata/vega-lite/issues/393))
-
-- ** Implement Labeling
+- Implement Labeling
 
 - Implement Dynamic Opacity Optimization (e.g. [for Scatter Plots](www.autodeskresearch.com/publications/overplotting
 ))
@@ -51,7 +40,12 @@ In Vega-Lite, we current have simple layout algorithm for visualizations.  There
 - Implement [Arc-length based aspect ratio optimization](www.justintalbot.com/2011/08/arc-length-based-aspect-ratio-selection/
 )
 
-- Optimize number of ticks on the axes.
+In Vega-Lite, we current have simple layout algorithm for visualizations.  There are a number of possible extensions.
+
+- [#33](https://github.com/uwdata/vega-lite/issues/33) — **Chart Nesting** -- currently row/column faceting generate children cells using cross operator.  Implementing nesting operator would produce more efficient layout.  (See [Tableau’s VizQL](http://www.tableausoftware.com/products/technology) and
+[Wilkinson’s Grammar of Graphics](http://books.google.com/books/about/The_Grammar_of_Graphics.html?id=_kRX4LoFfGQC))
+
+- Implement wrapped/table layout for small multiples ([#393](https://github.com/uwdata/vega-lite/issues/393))
 
 - Augment Vega-Lite with constraint-based layout for building dashboard
 
