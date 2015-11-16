@@ -21,9 +21,9 @@ A number of [issues with “easy” labels](https://github.com/uwdata/vega-lite/
 
 ## More types of Graphics
 - [Box Plots #220](https://github.com/uwdata/vega-lite/issues/220)
+- [Gantt Chart #686](https://github.com/vega/vega-lite/issues/686)
 - Polar Coordinate ([#408](https://github.com/uwdata/vega-lite/issues/408))
 - Tree Map
-- [Gantt Chart #686](https://github.com/vega/vega-lite/issues/686)
 - Violin Plots
 
 - Bubble Charts - (This also requires writing a bubble layout in Vega)
