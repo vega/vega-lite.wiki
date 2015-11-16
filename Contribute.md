@@ -18,10 +18,6 @@ A number of [issues with “easy” labels](https://github.com/uwdata/vega-lite/
 
 - If you have any questions, please feel free to post a question in our [discussion group](https://groups.google.com/forum/#!forum/vega-lite).
 
-## Command Line
-
-- Add command line utility.  Simply add a node script that compiles vega-lite specs into vega specs and use vega’s command line to produce images. [#34](https://github.com/uwdata/vega-lite/issues/34)
-
 ## Geographic Data and Map - [#74](https://github.com/uwdata/vega-lite/issues/74)
 
 One possible project is to extend vega-lite to support geographic data. First, extend Vega-lite to support geographic coordinate (latitude and longitude) and geographic projection and support TopoJSON and GeoJSON for rendering map geometry.  Adding Zooming and Panning Interaction using vega2 could be very helpful.
@@ -71,6 +67,9 @@ In Vega-lite, we current have simple layout algorithm for visualizations.  There
 [Voyager](https://github.com/uwdata/voyager)
 -->
 
+## Utility
+
+- Add command line utility.  Simply add a node script that compiles vega-lite specs into vega specs and use vega’s command line to produce images. [#34](https://github.com/uwdata/vega-lite/issues/34)
 
 ## Extend Vega
 
