@@ -27,8 +27,6 @@ A number of [issues with “easy” labels](https://github.com/uwdata/vega-lite/
 - Polar Coordinate ([#408](https://github.com/uwdata/vega-lite/issues/408))
 - Tree Map
 - Violin Plots
-
-- Bubble Charts - (This also requires writing a bubble layout in Vega)
 - Geographic Data and Map - [#74](https://github.com/uwdata/vega-lite/issues/74)
   - (Basic) extend Vega-Lite to support geographic coordinate (latitude and longitude) and geographic projection and support TopoJSON and GeoJSON for rendering map geometry.  
   - (Advance) Adding Zooming and Panning Interaction using vega2 could be very helpful.
