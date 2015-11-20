@@ -22,6 +22,8 @@ A number of [issues with “easy” labels](https://github.com/uwdata/vega-lite/
 ## More types of Graphics
 - [Box Plots #220](https://github.com/uwdata/vega-lite/issues/220)
 - [Gantt Chart #686](https://github.com/vega/vega-lite/issues/686)
+- Bullet Graph (Using Layering)
+- Horizon Chart (Simple first with 2 or 3 layer) 
 - Polar Coordinate ([#408](https://github.com/uwdata/vega-lite/issues/408))
 - Tree Map
 - Violin Plots
