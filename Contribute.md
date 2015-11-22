@@ -7,8 +7,6 @@ Here are some ways to contribute.
 Before submitting a bug report or feature request, check to make sure it hasn't already been submitted.
 When filing a a new issue, please include sufficient details that others can reproduce the bug.
 
-- Develop new examples. Build out a corpus of stand-alone examples.
-
 - Fix [bugs](https://github.com/uwdata/vega-lite/labels/bugs) and send a pull request!
 
 - Help us extend Vega-Lite. There are a number of issues that we have labeled as [help-wanted issues](https://github.com/uwdata/vega-lite/issues?q=is%3Aopen+label%3A%22help-wanted%22) that could benefit from your help!
@@ -18,6 +16,9 @@ A number of [issues with “easy” labels](https://github.com/uwdata/vega-lite/
 
 - If you have any questions, please feel free to post a question in our [discussion group]
 (https://groups.google.com/forum/#!forum/vega-lite).
+
+## Develop New Examples
+Please see [our github issue](https://github.com/vega/vega-lite/issues/770)
 
 ## More types of Graphics
 - [Box Plots #220](https://github.com/uwdata/vega-lite/issues/220)
