@@ -1,4 +1,5 @@
-Vega-lite provides a higher-level grammar for visual analysis, comparable to ggplot or Tableau, that generates complete [Vega](/vega/vega) specifications. This wiki contains [documentation](/vega/vega-lite/tree/master/docs/Documentation.md) and learning materials for getting up and running with Vega-lite.
+Vega-Lite provides a higher-level grammar for visual analysis, comparable to ggplot or Tableau, that generates complete [Vega](/vega/vega) specifications. 
 
-__Working In Progress__! We are working on updating this wiki with documentation and tutorials. 
+Vega-Lite’s [documentation](http://vega.github.io/vega-lite/docs/index.html) is hosted on github pages here. 
+
 
