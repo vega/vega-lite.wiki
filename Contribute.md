@@ -41,6 +41,9 @@ Please see [our github issue for some ideas.](https://github.com/vega/vega-lite/
 - Testing and improving temporal data support
 - Testing and improving text encoding
 
+## Tooltips
+- It would be great to have a tooltip plug-in.  
+
 ## Optimizing Layout and Aesthetics
 
 - Implement Labeling
