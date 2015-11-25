@@ -18,7 +18,10 @@ A number of [issues with “easy” labels](https://github.com/uwdata/vega-lite/
 (https://groups.google.com/forum/#!forum/vega-lite).
 
 ## Develop New Examples
-Please see [our github issue](https://github.com/vega/vega-lite/issues/770)
+Developing Vega-Lite examples is a great way to learn about Vega-Lite.  
+It will also help other people to learn about Vega-Lite.  
+
+Please see [our github issue for some ideas.](https://github.com/vega/vega-lite/issues/770)
 
 ## More types of Graphics
 - [Box Plots #220](https://github.com/uwdata/vega-lite/issues/220)
