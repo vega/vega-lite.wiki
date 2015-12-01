@@ -40,7 +40,7 @@ If you have time for a small, self-contained project or need an idea for a class
   - Extend [DataLib](http://github.com/vega/datalib) for converting commonly used geographic information (such as Address, State, Country)
 - Jittering [#396](https://github.com/vega/vega-lite/issues/396)
 
-### Labeling Tooltips
+### Labeling & Tooltips
 - Implement Labeling
 - It would be great to have a tooltip plug-in.  
 
