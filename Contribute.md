@@ -1,5 +1,3 @@
-**Help us develop Vega-Lite and its applications!**
-
 Interested in helping to improve Vega-Lite?
 This page lists some ways to contribute.
 
