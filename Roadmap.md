@@ -7,9 +7,7 @@
 
 ## 0.10 Optimizing Vega Output
 
-- Eliminate Stats [#648](../issues/648)
-- Make Stats Optional Input for the compile function [#465](../issues/465)
-- Make Data Type Specification Optional [#512](/vega/vega-lite/issues/512) and Revise Data Type specification
+
 - Eliminate Constant Value produced in the layout [#618](../issues/618)
   - Eliminate fixed domain value for binned field [#614](../issues/614)
 
@@ -30,3 +28,4 @@
 - Juxtaposing
 
 ### Interactions
+
