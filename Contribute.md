@@ -41,28 +41,22 @@ Please see [our github issue for some ideas.](https://github.com/vega/vega-lite/
 - Testing and improving temporal data support
 - Testing and improving text encoding
 
-## Tooltips
+## Labeling Tooltips
+- Implement Labeling
 - It would be great to have a tooltip plug-in.  
 
-## Optimizing Layout and Aesthetics
-
-- Implement Labeling
-
-- Implement Dynamic Opacity Optimization (e.g. [for Scatter Plots](www.autodeskresearch.com/publications/overplotting
-))
-
-- Implement [Arc-length based aspect ratio optimization](www.justintalbot.com/2011/08/arc-length-based-aspect-ratio-selection/
-)
-
-### Advanced
+## Advanced Topic
 
 - Augment Vega-Lite with constraint-based layout for building dashboard
+- Optimizing Layout and Aesthetics
+  - See if we can apply dynamic Opacity Optimization (e.g. [for Scatter Plots](www.autodeskresearch.com/publications/overplotting
+)) to vega-lite 
+  - See if we can apply [Arc-length based aspect ratio optimization](www.justintalbot.com/2011/08/arc-length-based-aspect-ratio-selection/) to Vega-Lite
 
 - [#33](https://github.com/uwdata/vega-lite/issues/33) — **Chart Nesting** -- currently row/column faceting generate children cells using cross operator.  Implementing nesting operator would produce more efficient layout.  (See [Tableau’s VizQL](http://www.tableausoftware.com/products/technology) and
 [Wilkinson’s Grammar of Graphics](http://books.google.com/books/about/The_Grammar_of_Graphics.html?id=_kRX4LoFfGQC))
 
 - Implement wrapped/table layout for small multiples ([#393](https://github.com/uwdata/vega-lite/issues/393))
-
 
 <!--
 ## Interactions
