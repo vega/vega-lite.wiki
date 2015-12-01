@@ -26,7 +26,7 @@ A number of [issues with “easy” labels](https://github.com/uwdata/vega-lite/
 If you have time for a small, self-contained project or need an idea for a class project at school, we also list a number of self-contained project ideas below.
 
 
-### Support More types of Graphics
+### Support More Types of Graphics
 - Statistical Graphics 
   - [Box Plots #220](https://github.com/uwdata/vega-lite/issues/220)
   - Violin Plots
