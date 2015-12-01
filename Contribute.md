@@ -27,18 +27,19 @@ If you have time for a small, self-contained project or need an idea for a class
 
 
 ### Support More types of Graphics
-- [Box Plots #220](https://github.com/uwdata/vega-lite/issues/220)
-- [Gantt Chart #686](https://github.com/vega/vega-lite/issues/686)
-- Bullet Graph (Using Layering)
-- Horizon Chart (Simple first with 2 or 3 layer) 
-- Polar Coordinate ([#408](https://github.com/uwdata/vega-lite/issues/408))
-- Tree Map
-- Violin Plots
+- Statistical Graphics 
+  - [Box Plots #220](https://github.com/uwdata/vega-lite/issues/220)
+  - Violin Plots
 - Geographic Data and Map - [#74](https://github.com/uwdata/vega-lite/issues/74)
   - (Basic) extend Vega-Lite to support geographic coordinate (latitude and longitude) and geographic projection and support TopoJSON and GeoJSON for rendering map geometry.  
   - (Advance) Adding Zooming and Panning Interaction using vega2 could be very helpful.
   - Extend [DataLib](http://github.com/vega/datalib) for converting commonly used geographic information (such as Address, State, Country)
 - Jittering [#396](https://github.com/vega/vega-lite/issues/396)
+- [Gantt Chart #686](https://github.com/vega/vega-lite/issues/686)
+- Bullet Graph (Using Layering)
+- Horizon Chart (Simple first with 2 or 3 layer) 
+- Polar Coordinate ([#408](https://github.com/uwdata/vega-lite/issues/408))
+- Tree Map
 
 ### Labeling & Tooltips
 - [Implement Labeling](https://github.com/vega/vega-lite/issues/240)
