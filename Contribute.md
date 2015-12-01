@@ -49,30 +49,33 @@ If you have time for a small, self-contained project or need an idea for a class
 
 - Add command line utility.  Simply add a node script that compiles vega-lite specs into vega specs and use vega’s command line to produce images. [#34](https://github.com/uwdata/vega-lite/issues/34)
 
-### Advanced Topic
+### Testing and Improving Test Coverage
+- Testing and improving temporal data support
+- Testing and improving text encoding
 
-- Augment Vega-Lite with constraint-based layout for building dashboard
-- Optimizing Layout and Aesthetics
-  - See if we can apply dynamic Opacity Optimization (e.g. [for Scatter Plots](www.autodeskresearch.com/publications/overplotting
-)) to vega-lite 
-  - See if we can apply [Arc-length based aspect ratio optimization](www.justintalbot.com/2011/08/arc-length-based-aspect-ratio-selection/) to Vega-Lite
+### Advanced Layout and Aesthetics
 
 - [#33](https://github.com/uwdata/vega-lite/issues/33) — **Chart Nesting** -- currently row/column faceting generate children cells using cross operator.  Implementing nesting operator would produce more efficient layout.  (See [Tableau’s VizQL](http://www.tableausoftware.com/products/technology) and
 [Wilkinson’s Grammar of Graphics](http://books.google.com/books/about/The_Grammar_of_Graphics.html?id=_kRX4LoFfGQC))
 
 - Implement wrapped/table layout for small multiples ([#393](https://github.com/uwdata/vega-lite/issues/393))
 
+
+- Augment Vega-Lite with constraint-based layout for building dashboard
+
+- See if we can apply dynamic Opacity Optimization (e.g. [for Scatter Plots](www.autodeskresearch.com/publications/overplotting
+)) to Vega-Lite
+- See if we can apply [Arc-length based aspect ratio optimization](www.justintalbot.com/2011/08/arc-length-based-aspect-ratio-selection/) to Vega-Lite
+
+
 <!--
 ## Interactions
 - Leverage [vega2](https://github.com/uwdata/vega/tree/v2)’s interaction to include basic interactions including selecting data point legends (and highlights), brushing area (for points), brushing axis. (for bar?).
-- Create data management toolkit for view coordination in vega-lite-based applications such as
+- Create data management toolkit for view coordination in for application of Vega-Lite such as
 [PoleStar](https://github.com/uwdata/polestar) and
 [Voyager](https://github.com/uwdata/voyager)
 -->
 
-### Testing and Improving Test Coverage
-- Testing and improving temporal data support
-- Testing and improving text encoding
 
 ## Help Improve Vega-Lite Applications
 
