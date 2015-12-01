@@ -45,6 +45,10 @@ Please see [our github issue for some ideas.](https://github.com/vega/vega-lite/
 - Implement Labeling
 - It would be great to have a tooltip plug-in.  
 
+## Utility
+
+- Add command line utility.  Simply add a node script that compiles vega-lite specs into vega specs and use vega’s command line to produce images. [#34](https://github.com/uwdata/vega-lite/issues/34)
+
 ## Advanced Topic
 
 - Augment Vega-Lite with constraint-based layout for building dashboard
@@ -65,16 +69,6 @@ Please see [our github issue for some ideas.](https://github.com/vega/vega-lite/
 [PoleStar](https://github.com/uwdata/polestar) and
 [Voyager](https://github.com/uwdata/voyager)
 -->
-
-## Utility
-
-- Add command line utility.  Simply add a node script that compiles vega-lite specs into vega specs and use vega’s command line to produce images. [#34](https://github.com/uwdata/vega-lite/issues/34)
-
-## Extend Vega
-
-Some features will require you to implement new transformation in vega first.
-
-- For example, add more binning techniques such as [hexagonal binning](http://bl.ocks.org/mbostock/4248145).
 
 ## Help Improve Vega-Lite Applications
 
