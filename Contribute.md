@@ -3,19 +3,16 @@
 Interested in helping to improve Vega-Lite?
 Here are some ways to contribute.
 
+If you have any questions, please feel free to post a question in our [discussion group]
+(https://groups.google.com/forum/#!forum/vega-lite).
+
+## Find and Fix Bugs
+
 - Find a bug? Report it as [an issue](https://github.com/uwdata/vega-lite/issues).
 Before submitting a bug report or feature request, check to make sure it hasn't already been submitted.
 When filing a a new issue, please include sufficient details that others can reproduce the bug.
 
 - Fix [bugs](https://github.com/uwdata/vega-lite/labels/bugs) and send a pull request!
-
-- Help us extend Vega-Lite. There are a number of issues that we have labeled as [help-wanted issues](https://github.com/uwdata/vega-lite/issues?q=is%3Aopen+label%3A%22help-wanted%22) that could benefit from your help!
-A number of [issues with “easy” labels](https://github.com/uwdata/vega-lite/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Ahelp-wanted+label%3Aeasy) are probably simple to begin with. 
-
-- If you have time for a small, self-contained project or need an idea for a class project at school, we also list a number of self-contained project ideas below.
-
-- If you have any questions, please feel free to post a question in our [discussion group]
-(https://groups.google.com/forum/#!forum/vega-lite).
 
 ## Develop New Examples
 Developing Vega-Lite examples is a great way to learn about Vega-Lite.  
@@ -23,7 +20,15 @@ It will also help other people to learn about Vega-Lite.
 
 Please see [our github issue for some ideas.](https://github.com/vega/vega-lite/issues/770)
 
-## More types of Graphics
+## Extend Vega-Lite
+
+Help us extend Vega-Lite. There are a number of issues that we have labeled as [help-wanted issues](https://github.com/uwdata/vega-lite/issues?q=is%3Aopen+label%3A%22help-wanted%22) that could benefit from your help!
+A number of [issues with “easy” labels](https://github.com/uwdata/vega-lite/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Ahelp-wanted+label%3Aeasy) are probably simple to begin with. 
+
+If you have time for a small, self-contained project or need an idea for a class project at school, we also list a number of self-contained project ideas below.
+
+
+### Support More types of Graphics
 - [Box Plots #220](https://github.com/uwdata/vega-lite/issues/220)
 - [Gantt Chart #686](https://github.com/vega/vega-lite/issues/686)
 - Bullet Graph (Using Layering)
@@ -37,19 +42,15 @@ Please see [our github issue for some ideas.](https://github.com/vega/vega-lite/
   - Extend [DataLib](http://github.com/vega/datalib) for converting commonly used geographic information (such as Address, State, Country)
 - Jittering [#396](https://github.com/vega/vega-lite/issues/396)
 
-## Testing and Improving
-- Testing and improving temporal data support
-- Testing and improving text encoding
-
-## Labeling Tooltips
+### Labeling Tooltips
 - Implement Labeling
 - It would be great to have a tooltip plug-in.  
 
-## Utility
+### Utility
 
 - Add command line utility.  Simply add a node script that compiles vega-lite specs into vega specs and use vega’s command line to produce images. [#34](https://github.com/uwdata/vega-lite/issues/34)
 
-## Advanced Topic
+### Advanced Topic
 
 - Augment Vega-Lite with constraint-based layout for building dashboard
 - Optimizing Layout and Aesthetics
@@ -69,6 +70,10 @@ Please see [our github issue for some ideas.](https://github.com/vega/vega-lite/
 [PoleStar](https://github.com/uwdata/polestar) and
 [Voyager](https://github.com/uwdata/voyager)
 -->
+
+### Testing and Improving Test Coverage
+- Testing and improving temporal data support
+- Testing and improving text encoding
 
 ## Help Improve Vega-Lite Applications
 
