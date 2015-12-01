@@ -41,8 +41,8 @@ If you have time for a small, self-contained project or need an idea for a class
 - Jittering [#396](https://github.com/vega/vega-lite/issues/396)
 
 ### Labeling & Tooltips
-- Implement Labeling
-- It would be great to have a tooltip plug-in.  
+- [Implement Labeling](https://github.com/vega/vega-lite/issues/240)
+- [Implement tooltip](https://github.com/vega/vega-lite/issues/525)
 
 ### Utility
 
