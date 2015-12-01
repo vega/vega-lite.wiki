@@ -53,19 +53,19 @@ If you have time for a small, self-contained project or need an idea for a class
 - Testing and improving temporal data support
 - Testing and improving text encoding
 
-### Advanced Layout and Aesthetics
+### Layout and Aesthetics
 
 - [#33](https://github.com/uwdata/vega-lite/issues/33) — **Chart Nesting** -- currently row/column faceting generate children cells using cross operator.  Implementing nesting operator would produce more efficient layout.  (See [Tableau’s VizQL](http://www.tableausoftware.com/products/technology) and
 [Wilkinson’s Grammar of Graphics](http://books.google.com/books/about/The_Grammar_of_Graphics.html?id=_kRX4LoFfGQC))
 
 - Implement wrapped/table layout for small multiples ([#393](https://github.com/uwdata/vega-lite/issues/393))
 
+- Advanced Topics
+  - Augment Vega-Lite with constraint-based layout for building dashboard
 
-- Augment Vega-Lite with constraint-based layout for building dashboard
-
-- See if we can apply dynamic Opacity Optimization (e.g. [for Scatter Plots](www.autodeskresearch.com/publications/overplotting
+  - See if we can apply dynamic Opacity Optimization (e.g. [for Scatter Plots](www.autodeskresearch.com/publications/overplotting
 )) to Vega-Lite
-- See if we can apply [Arc-length based aspect ratio optimization](www.justintalbot.com/2011/08/arc-length-based-aspect-ratio-selection/) to Vega-Lite
+  - See if we can apply [Arc-length based aspect ratio optimization](www.justintalbot.com/2011/08/arc-length-based-aspect-ratio-selection/) to Vega-Lite
 
 
 <!--
