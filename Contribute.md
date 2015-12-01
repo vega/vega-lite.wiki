@@ -1,7 +1,7 @@
 **Help us develop Vega-Lite and its applications!**
 
 Interested in helping to improve Vega-Lite?
-Here are some ways to contribute.
+This page lists some ways to contribute.
 
 If you have any questions, please feel free to post a question in our [discussion group]
 (https://groups.google.com/forum/#!forum/vega-lite).
