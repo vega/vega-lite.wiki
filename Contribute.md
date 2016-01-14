@@ -1,17 +1,7 @@
-Interested in helping to improve Vega-Lite?
-This page lists some ways to contribute.
+Interested in helping to improve Vega-Lite?  Look at our CONTRIBUTE.md.
 
-If you have any questions, please feel free to post a question in our [discussion group]
-(https://groups.google.com/forum/#!forum/vega-lite).
 
-## Find and Fix Bugs
-
-- Find a bug? Report it as [an issue](https://github.com/uwdata/vega-lite/issues).
-Before submitting a bug report or feature request, check to make sure it hasn't already been submitted.
-When filing a a new issue, please include sufficient details that others can reproduce the bug.
-
-- Fix [bugs](https://github.com/uwdata/vega-lite/labels/bugs) and send a pull request!
-
+———— 
 ## Develop New Examples
 Developing Vega-Lite examples is a great way to learn about Vega-Lite.  
 It will also help other people to learn about Vega-Lite.  
