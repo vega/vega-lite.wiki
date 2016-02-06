@@ -1,5 +1,5 @@
 Interested in helping to improve Vega-Lite?  Look at our [CONTRIBUTE.md](https://github.com/vega/vega-lite/blob/master/CONTRIBUTING.md).
 
-### H3
+### Field, Value, and Type
 
-#### H4
+#### Inline Data Transform
