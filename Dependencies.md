@@ -3,7 +3,7 @@ digraph G {
 	rankdir=BT;
 
 	scale [style="dashed"]
-    marks [style="dashed"]
+        marks [style="dashed"]
 	rankscale [style="dashed"]
 	raw [style="dashed"]
 	layout [style="dashed"]
@@ -40,7 +40,7 @@ digraph G {
 
 	scale -> nonposfilter
 
-    // depends on either of these
+        // depends on either of these
 	nonposfilter -> raw [style="dashed"]
 	nonposfilter -> stacksum [style="dashed"]
 
@@ -51,3 +51,4 @@ digraph G {
 }
 ```
 
+![](http://s33.postimg.org/ppgtryer3/image.png)
